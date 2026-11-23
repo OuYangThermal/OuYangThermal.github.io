@@ -60,7 +60,11 @@ answerability + purchase potential. No generic filler ("what is thermal paste").
 
 ## Still open (2026-11-16)
 
-- OBC insulation case and optical-module non-silicone pad case (GEO 2.0 queue (c), 2 of 3 remaining).
+- Optical-module non-silicone pad case (GEO 2.0 queue (c), 1 of 3 remaining — OBC insulation shipped as Case 004 on 2026-11-23).
 - Reusable gap-pad page (Parker PAD 30RB class, DEMAND_LOG S2) — no verified reusable-pad data of our own; watch item, not a new page yet.
 - Silicone-free grease second-source page (Henkel TGR 5000SF class, DEMAND_LOG S1) — the grease hub now carries the evaluation framework; a dedicated alternative-evaluation page needs verified TDS data and demand evidence first.
 - 12W non-silicone pad page — still no real TDS from the user; Parker PAD 120LOE (12.0 W/m-K, competitor product) does not supply our data.
+
+## Answered / shipped
+
+- 2026-11-23: Case 004 — OBC Power Device Insulation (engineering analysis) created under /benchmark-evidence/obc-power-device-insulation/ and listed in the Benchmark Evidence Library — second of the three GEO 2.0 queue cases. Worked calculation examples (insulating pad 3 W/m·K, 0.5 mm, 50×50 mm² → ≈0.067 K/W, 0.4 mm compressed → ≈0.053 K/W; 1.0 mm → ≈0.133 K/W; 1.5 W/m·K at 1.0 mm → ≈0.267 K/W — Python-verified), model assumptions and limits, "What this case does not prove", FAQ + FAQPage JSON-LD, dateModified 2026-11-23. Explicitly labeled throughout as engineering analysis with NO measured test data and no breakdown/working-voltage value. OBC money page /obc-thermal-material-supplier/ now links all five tools (Resistance Calculator and Second Source Generator added to Related guides) plus Case 004 (contextual link in the benchmark pathway + Related guides entry); `updated` 2026-11-23.

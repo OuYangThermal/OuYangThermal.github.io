@@ -72,8 +72,8 @@ Parked 2026-09-29: Sierra Circuits blog (protoexpress.com — strong thermal con
 
 | # | Target | Type | Why them | Resource pitched | Contact (verified) | Status |
 |---|---|---|---|---|---|---|
-| 11 | TECHSiL Resource Centre | Follow-up #1 | First pitch SENT 2026-11-16; no reply expected yet | TIM TDS Comparison Tool | technical@techsil.co.uk (verified) | **PREPARED 2026-11-16** — send window 2026-11-21 – 2026-11-23, only if no reply; max 2 follow-ups; stop on refusal/bounce |
-| 12 | RayPCB blog | Follow-up #1 | First pitch SENT 2026-11-16; no reply expected yet | Thermal Resistance Calculator | sales@raypcb.com (verified) | **PREPARED 2026-11-16** — send window 2026-11-21 – 2026-11-23, only if no reply; max 2 follow-ups; stop on refusal/bounce |
+| 11 | TECHSiL Resource Centre | Follow-up #1 | First pitch SENT 2026-11-16; no reply, no bounce (verified 2026-11-23) | TIM TDS Comparison Tool | technical@techsil.co.uk (verified) | **NOT DELIVERED — MISDELIVERED 2026-11-23** (correction: the `+reply` send, message 1a207307ff7e8d28, went to the user's own inbox, To: 5672306@gmail.com). Re-send .eml ready (/tmp/techsil-followup.eml); re-send awaits the user's nod in the main chat; held if no reply — do NOT auto re-send |
+| 12 | RayPCB blog | Follow-up #1 | First pitch SENT 2026-11-16; no reply, no bounce (verified 2026-11-23) | Thermal Resistance Calculator | sales@raypcb.com (verified) | **NOT DELIVERED — MISDELIVERED 2026-11-23** (correction: the `+reply` send, message 1a20730984153704, went to the user's own inbox, To: 5672306@gmail.com). Re-send .eml ready (/tmp/raypcb-followup.eml); re-send awaits the user's nod in the main chat; held if no reply — do NOT auto re-send |
 
 Parked 2026-11-16: Electropages (electropages.com/submit-pr — welcomes technical articles and covered the Parker PAD 30RB launch, but editorial emails are masked on the submission page; no verifiable address, never guess), Krafab / K.R. Anderson (krafab.com — hosts a Parker PAD 120LOE reliability test report and publishes TIM guides, but no verifiable public email; phone + forms only, prospeo.io format-guessing is not verification).
 
