@@ -26,6 +26,12 @@ Worked bulk-resistance calculation examples for IGBT baseplate and magnetics-gap
 
 [Review Case 003: PCS power module TIM selection]({{ '/benchmark-evidence/pcs-power-module-tim-selection/' | relative_url }})
 
+### Case 004 — OBC power device insulation (engineering analysis)
+
+Worked bulk-resistance calculation examples for thin insulating pads under OBC power devices, packaged from the OBC insulator and selection guides with the Case 001/002 method format. The isolation margin is always bought with thermal budget: doubling the insulator thickness doubles its bulk resistance. **This case contains no measured test data** — all numbers are illustrative calculations with stated assumptions and limits, not product data or a material recommendation, and no breakdown-voltage or working-voltage value is presented.
+
+[Review Case 004: OBC power device insulation]({{ '/benchmark-evidence/obc-power-device-insulation/' | relative_url }})
+
 ## How to use this library
 
 Use a case as a source node for a controlled benchmark—not as a universal equivalence claim. Start from the measured values and method context, then align thickness, pressure, surfaces, electrical requirements, reliability conditions and assembly validation for the target application.
