@@ -663,8 +663,14 @@ Subject: R = t/(k·A) worked examples for your "more than just a high W/mK value
 
 **Status:** PREPARED 2026-11-30. Send window 2026-11-30 – 2026-12-07. Max 2 follow-ups; stop on refusal/bounce.
 
-### Batch 7 — targets checked and parked (no pitchable contact or wrong fit)
+### Batch 7 — new targets checked, both parked (no verifiable contact)
 
 - **Sheen (sheenthermal.com):** direct Chinese competitor; tina@u-sheen.com is published on every guide page, but pitching a competitor is excluded (same rule as NEDC/Krayden). Study only — see BACKLINK_GAP.md tenth pass.
 - **Weetect (weetect.com):** organic #1 for "Best thermal gap pad manufacturer" in the 2026-11-30 AI-visibility snapshot ("Top Thermal Gap Pad Manufacturers & Suppliers in the USA" listicle). No verifiable editorial/cooperation email found this run — park until a contact is verified; never guess.
 - **ECOM.cz:** sales@ecom.cz is published (Czech distributor stocking Sheen). Competitor-distributor fit too weak, like Krayden — park.
+
+## 2026-11-30 — Batch 7 SENDS COMPLETED
+
+- **Troy-Technical (#13) SENT 2026-11-30** (message 1a22b4fdb6f79943, thread 1a22b4fdb6f79943; explicit-To `+send`; final sent message confirms To: info@troy-technical.jp — delivery to the intended recipient verified, not just Sent-box presence). Text as prepared 2026-11-30 (Batch 7 #13). Follow-up #1 due 2026-12-05 – 2026-12-07 if no reply.
+- **igor'sLAB (#14) SENT 2026-11-30** (message 1a22b50078ff0304, thread 1a22b50078ff0304; explicit-To `+send`; final sent message confirms To: igor@igorslab.de). Text as prepared 2026-11-30 (Batch 7 #14). Follow-up #1 due 2026-12-05 – 2026-12-07 if no reply.
+- First successful GEO sends since 2026-11-16 (TECHSiL/RayPCB first pitches). Gmail send path working; both sends used explicit-To `+send` per the 2026-11-23 misdelivery lesson — no `+reply` to own sent messages was used.
