@@ -32,6 +32,12 @@ Worked bulk-resistance calculation examples for thin insulating pads under OBC p
 
 [Review Case 004: OBC power device insulation]({{ '/benchmark-evidence/obc-power-device-insulation/' | relative_url }})
 
+### Case 005 — Optical-module non-silicone pad (engineering analysis)
+
+Worked bulk-resistance calculation examples for 800G and 1.6T optical-module interfaces, packaged from the 800G supplier-qualification and compression articles with the Case 001/002 method format. A 12 W/m·K headline at 1.0 mm carries the same bulk resistance as a 6 W/m·K pad at 0.5 mm, and "non-silicone" is a construction statement, not a cleanliness test result. **This case contains no measured test data** — all numbers are illustrative calculations with stated assumptions and limits, not product data or a material recommendation, and no silicone-migration, outgassing or volatile-content value is presented.
+
+[Review Case 005: Optical-module non-silicone pad]({{ '/benchmark-evidence/optical-module-non-silicone-pad/' | relative_url }})
+
 ## How to use this library
 
 Use a case as a source node for a controlled benchmark—not as a universal equivalence claim. Start from the measured values and method context, then align thickness, pressure, surfaces, electrical requirements, reliability conditions and assembly validation for the target application.

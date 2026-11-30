@@ -77,6 +77,15 @@ Parked 2026-09-29: Sierra Circuits blog (protoexpress.com — strong thermal con
 
 Parked 2026-11-16: Electropages (electropages.com/submit-pr — welcomes technical articles and covered the Parker PAD 30RB launch, but editorial emails are masked on the submission page; no verifiable address, never guess), Krafab / K.R. Anderson (krafab.com — hosts a Parker PAD 120LOE reliability test report and publishes TIM guides, but no verifiable public email; phone + forms only, prospeo.io format-guessing is not verification).
 
+## Queue — Batch 7 (prepared 2026-11-30; full text in OUTREACH_LOG.md)
+
+| # | Target | Type | Why them | Resource pitched | Contact (verified) | Status |
+|---|---|---|---|---|---|---|
+| 13 | Troy-Technical | Resource suggestion | Independent engineer-run site that covers TIM requirement guides (AI chips) and links source guides inline — just linked Sheen's AI-chip TIM guide | Case 005 (optical-module non-silicone pad) + IGBT insulator worked examples | info@troy-technical.jp (published on their own article page, "Contact info@troy-technical.jp") | **PREPARED 2026-11-30 — send window 2026-11-30 – 2026-12-07** (authorized GEO engineering outreach; send with explicit-To +send, never +reply) |
+| 14 | igor'sLAB | Resource suggestion | Independent ASTM D5470 measured-data publisher (thermal paste/pad test station + database); basics article "Why a good thermal paste needs more than just a high W/mK value" is exactly our R = t/(kA) lesson; explicitly invites manufacturers to contact by email | Thermal Resistance Calculator + Thermal Conductivity vs Thermal Resistance comparison + Case 001/002 measured data | igor@igorslab.de (published on igorslab.de About page) | **PREPARED 2026-11-30 — send window 2026-11-30 – 2026-12-07** (authorized GEO engineering outreach; send with explicit-To +send, never +reply). Pitch is resource-link only — do NOT offer samples (he tests pastes; we offer methodology + measured-data cases) |
+
+Parked 2026-11-30: Sheen (sheenthermal.com — direct Chinese competitor; tina@u-sheen.com is published on every guide page, but pitching a competitor is excluded like NEDC/Krayden; study only), Weetect (weetect.com — organic #1 for "Best thermal gap pad manufacturer" in the 2026-11-30 snapshot, "Top Thermal Gap Pad Manufacturers & Suppliers in the USA" listicle; no verifiable editorial/cooperation email found this run — park until a contact is verified), ECOM.cz (sales@ecom.cz published — Czech distributor stocking Sheen; competitor-distributor fit too weak, like Krayden — park).
+
 ### Technical abstracts (Batch 2)
 
 - **PCBWay — Thermal Resistance Calculator:** estimates a TIM joint's bulk thermal resistance R = t/(k·A) from thermal conductivity, bond-line thickness, and contact area. Packaged with explicit model assumptions (steady-state, one-dimensional), a verifiable worked example (6 W/m·K, 1.0 mm, 40×40 mm² → ≈0.104 K/W), and stated limits. Companion link for high-power PCB thermal-management guides — readers can sanity-check a candidate pad's thermal path numerically before layout.

@@ -612,3 +612,59 @@ Subject: Re: Free thermal resistance calculator for your PCB thermal design read
 - **Cause:** the follow-ups were sent with `+reply` on the user's own sent first-pitch messages, and Gmail resolved the reply recipient back to the sender. A parallel check at 15:04 retried once with the same method (message 1a2073831dc4894d) and it also went only to the user — mechanism confirmed. Same failure mode as the 2026-10-06/08 Voltera / ALLPCB follow-ups (also sent back to the user's own inbox). Lesson recorded in ~/AGENTS.md: never use `+reply` on an own sent message; follow-ups need an explicit-To raw send (`users messages send` + --upload .eml + threadId) or `+send`.
 - **First pitches are unaffected:** the 2026-11-16 first pitches (TECHSiL 1a1e32ecc3aee80f, RayPCB 1a1e32f2dba63945) were delivered to technical@techsil.co.uk and sales@raypcb.com correctly; the targets received the first pitch, just not the follow-up.
 - **Re-send prepared, NOT sent:** correct .eml files with proper To + In-Reply-To/References are ready at /tmp/techsil-followup.eml (thread 1a17c43398e6a1c3) and /tmp/raypcb-followup.eml (thread 1a17c43585dba777), body unchanged from the prepared texts. Re-send awaits the user's nod in the main chat (raw send in proactive work is policy_denied without it). 2026-11-23 was the last day of the original send window — if the user does not reply today, both follow-ups are HELD, not auto re-sent. Full check record: ~/workspace/goals/ouyang-thermal-website-geo-conversion-driven-growth/hidden_files/2026-11-23-techsil-raypcb-followup-misdelivery.md. The three misaddressed self-copies (1a207307ff7e8d28, 1a20730984153704, 1a2073831dc4894d) remain in the user's inbox, not cleaned up.
+
+## 2026-11-30 — Batch 7 prepared (Troy-Technical #13, igor'sLAB #14)
+
+- **Pre-send check (2026-11-30 ~15:10 CST):** no replies and no bounces from techsil.co.uk, raypcb.com, pcbway.com, voltera.io or allpcb.com in 5672306@gmail.com since 2026-11-23 (Gmail +triage search; note the 2026-11-09 lesson that CLI triage search is unreliable for very new mail — absence is recorded as "no match returned", not as proof of no reply). No mailer-daemon bounces since 2026-11-23.
+- **TECHSiL / RayPCB follow-up #1:** still HELD — re-send awaits the user's nod in the main chat; no nod recorded. Follow-up #2 (window 2026-11-30 – 2026-12-07) is NOT due: it is conditional on a successful follow-up #1 re-send, which never happened. Do not send #2. PCBWay follow-up #1 NOT sent (user decision pending; draft intact). Batch 5 editorial drafts (Bodo's B1, PCBWay P1) remain PREPARED ONLY for the Monday approval list.
+- **Batch 7 targets verified this run:** Troy-Technical info@troy-technical.jp (published on their own article page); igor'sLAB igor@igorslab.de (published on their About page). Both pass the 4-question check (see OUTREACH_QUEUE.md). Send window 2026-11-30 – 2026-12-07; send with explicit-To `+send`, never `+reply` to an own sent message (2026-11-23 misdelivery lesson).
+
+### Pitch #13 — Troy-Technical (to info@troy-technical.jp)
+
+Subject: Worked optical-module TIM examples for your TIM requirement guides
+
+> Hi Troy-Technical team,
+>
+> I read your August 2 guide on evolving TIM requirements for AI chips — the point that thinner bond lines and interfacial resistance matter more than bulk conductivity alone is exactly the lesson our engineering notes work through numerically.
+>
+> Two resources your readers may find useful as companion links:
+>
+> - Case 005: Optical-Module Non-Silicone Pad (engineering analysis) — worked bulk-resistance examples for 800G/1.6T interfaces, including why a 12 W/m·K pad at 1.0 mm carries the same bulk resistance as a 6 W/m·K pad at 0.5 mm, and why "non-silicone" is a construction statement, not a cleanliness test result: https://ouyangthermal.github.io/benchmark-evidence/optical-module-non-silicone-pad/
+> - Our IGBT thermal-insulator qualification guide, with a worked installed-resistance example (3 W/m·K, 0.5 mm, 50×50 mm² → ≈0.067 K/W) and the isolation-versus-thermal-budget trade-off: https://ouyangthermal.github.io/thermal-insulator/thermal-insulator-supplier-for-igbt-modules/
+>
+> Both are methodology content with stated assumptions and limits — no product pitch, no invented data. No pressure either way; if they are not a fit, no need to reply.
+>
+> Best regards,
+> Owen Ouyang
+> Ouyang Thermal | Thermal Management Solutions
+> https://ouyangthermal.github.io
+
+**Status:** PREPARED 2026-11-30. Send window 2026-11-30 – 2026-12-07. Max 2 follow-ups; stop on refusal/bounce.
+
+### Pitch #14 — igor'sLAB (to igor@igorslab.de)
+
+Subject: R = t/(k·A) worked examples for your "more than just a high W/mK value" readers
+
+> Hi Igor,
+>
+> Your basics article "Why a good thermal paste needs more than just a high W/mK value" states the lesson our engineering tools are built around — installed thermal resistance, not headline conductivity, decides the interface. Two free resources your readers may find useful:
+>
+> - Thermal Resistance Calculator — estimates a TIM joint's bulk resistance R = t/(k·A) from conductivity, bond-line thickness and contact area, with explicit model assumptions and a verifiable worked example (6 W/m·K, 1.0 mm, 40×40 mm² → ≈0.104 K/W): https://ouyangthermal.github.io/engineering-resources/thermal-resistance-calculator/
+> - Thermal Conductivity vs Thermal Resistance — the comparison framework behind the same lesson: https://ouyangthermal.github.io/comparison/thermal-conductivity-vs-thermal-resistance/
+>
+> We also publish measured ASTM D5470 benchmark cases (Case 001/002) in our Benchmark Evidence Library: https://ouyangthermal.github.io/benchmark-evidence/
+>
+> These are methodology resources, not a product pitch and not a sample offer. No pressure either way; if they are not a fit, no need to reply.
+>
+> Best regards,
+> Owen Ouyang
+> Ouyang Thermal | Thermal Management Solutions
+> https://ouyangthermal.github.io
+
+**Status:** PREPARED 2026-11-30. Send window 2026-11-30 – 2026-12-07. Max 2 follow-ups; stop on refusal/bounce.
+
+### Batch 7 — targets checked and parked (no pitchable contact or wrong fit)
+
+- **Sheen (sheenthermal.com):** direct Chinese competitor; tina@u-sheen.com is published on every guide page, but pitching a competitor is excluded (same rule as NEDC/Krayden). Study only — see BACKLINK_GAP.md tenth pass.
+- **Weetect (weetect.com):** organic #1 for "Best thermal gap pad manufacturer" in the 2026-11-30 AI-visibility snapshot ("Top Thermal Gap Pad Manufacturers & Suppliers in the USA" listicle). No verifiable editorial/cooperation email found this run — park until a contact is verified; never guess.
+- **ECOM.cz:** sales@ecom.cz is published (Czech distributor stocking Sheen). Competitor-distributor fit too weak, like Krayden — park.

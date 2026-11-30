@@ -11,6 +11,8 @@ email_subject: "Thermal Material Inquiry – Dow 5121C Alternative"
 
 A Dow 5121C alternative cannot be established from a conductivity number or product description alone. A candidate should be benchmarked against the incumbent using equivalent thickness, pressure, fixtures, test methods, electrical criteria, and aging conditions. This page does not claim authorization, equivalence, or a drop-in replacement relationship with Dow or any brand owner.
 
+DOWSIL™ TC-5121C itself is a flowable, non-curing thermally conductive compound — a grease, not a pre-cut pad. Dow's TDS states 2.8 W/m·K and 0.09 °C·cm²/W thermal resistance at 40 psi, so a candidate comparison must start from the incumbent's actual form and bond-line conditions, not from a pad-form assumption. ([DOWSIL™ TC-5121C TDS, Form No. 11-3587-01 A](https://www.krayden.com/products/10105/files/7509))
+
 ## What engineers should compare
 
 Compare thermal conductivity method, thermal resistance, available thicknesses and tolerance, hardness scale, [compression response]({{ '/engineering-resources/thermal-pad-compression-calculator/' | relative_url }}) (screen the compression ratio and compressed bond-line thickness against the installed gap), electrical insulation, dielectric strength, breakdown voltage, temperature range, mechanical stability, application pressure, bond-line thickness, compression set, and long-term aging. Also review handling, die cutting, liner, storage, documentation, lot traceability, and change control.

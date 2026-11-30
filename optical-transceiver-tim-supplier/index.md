@@ -58,7 +58,7 @@ Use this gated path:
 
 1. **Requirement definition:** freeze the heat path, tolerance stack, force budget and acceptance criteria.
 2. **Document screening:** align methods, units, thickness and test conditions; identify missing evidence. Use the [TIM TDS Comparison Tool]({{ '/engineering-resources/tim-tds-comparison-tool/' | relative_url }}) to expose non-comparable datasheet fields before trusting a W/m·K ranking.
-3. **Same-condition benchmark:** compare incumbent and candidate at matched compressed thickness, pressure, surfaces and temperature.
+3. **Same-condition benchmark:** compare incumbent and candidate at matched compressed thickness, pressure, surfaces and temperature. For the non-silicone and 12 W/m·K question specifically, see [Case 005: Optical-module non-silicone pad]({{ '/benchmark-evidence/optical-module-non-silicone-pad/' | relative_url }}) — worked bulk-resistance examples showing why a 12 W/m·K headline at 1.0 mm equals a 6 W/m·K pad at 0.5 mm, and why "non-silicone" is a construction statement, not a cleanliness test result (engineering analysis, no measured data).
 4. **Finished-part sample:** inspect die cuts, liner, orientation, cleanliness, packaging and handling.
 5. **Module and host validation:** test representative modules, cages and heat sinks, including relevant tolerance extremes.
 6. **Reliability and multiple lots:** repeat the critical checks after project-relevant exposure and across delivered lots.
@@ -103,6 +103,7 @@ Coupon data supports screening but does not establish module approval. A candida
 - [TIM Selection Tool]({{ '/engineering-resources/tim-selection-tool/' | relative_url }})
 - [TIM TDS Comparison Tool]({{ '/engineering-resources/tim-tds-comparison-tool/' | relative_url }})
 - [Second Source Qualification Generator]({{ '/engineering-resources/second-source-qualification-generator/' | relative_url }})
+- [Case 005: Optical-module non-silicone pad (engineering analysis)]({{ '/benchmark-evidence/optical-module-non-silicone-pad/' | relative_url }})
 - [TIMs for Optical Transceivers]({{ '/optical-module/thermal-interface-materials-for-optical-transceivers/' | relative_url }})
 - [Thermal Pad Selection for Optical Modules]({{ '/optical-module/thermal-pad-selection-for-optical-modules/' | relative_url }})
 - [800G Optical-Module Thermal Pad Supplier Qualification]({{ '/optical-module/thermal-pad-supplier-for-800g-optical-modules/' | relative_url }})

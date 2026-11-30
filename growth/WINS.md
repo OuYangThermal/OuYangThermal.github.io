@@ -1,5 +1,12 @@
 # Wins — confirmed only, no vanity metrics
 
+## 2026-11-30
+
+- **FIRST CONFIRMED AI CITATION (snapshot, not yet a stable win):** Google AI Overviews retest 2026-11-30 — Ouyang Thermal is cited in the "Alternative to Dow 5121C thermal pad" AI Overview: inline link "Ouyang Thermal's Dow 5121C Alternative Evaluation" in the Qualification-testing section, first entry in the source list, plus the pillar page ("China Thermal Interface Material Supplier | Ouyang Thermal") in Related links. First brand mention in any AI answer since the 2026-09-27 baseline (8 retests). The Dow page also holds organic #1 for its exact query for the second consecutive snapshot (2026-11-23 and 2026-11-30). Recorded as a snapshot observation — the citation must repeat in the next retest before it counts as a stable win. The Dow page's grease-form clarification (verified Dow TDS values, 2.8 W/m·K / 0.09 °C·cm²/W at 40 psi) was added the same run; whether it helps the citation hold is unproven.
+- IGBT thermal-insulator money page upgraded with the proven methodology packaging (worked example, assumptions/limits, all five tools, FAQPage JSON-LD, three labeled CTAs now rendering, provenance "Last reviewed 2026-11-30"); Case 005 (optical-module non-silicone pad) created, completing the three GEO 2.0 queue cases; optical money page links Case 005. Build PASS, check_site.py PASS, production verification recorded in the experiment log after push.
+- Batch 7 prepared with verified contacts: Troy-Technical (#13, info@troy-technical.jp) and igor'sLAB (#14, igor@igorslab.de); send window 2026-11-30 – 2026-12-07.
+- GSC still blocked (tenth consecutive week; owner re-sign-in still pending) — no new search data this week.
+
 ## 2026-10-08
 
 - Compression calculator upgraded with citable methodology packaging: model assumptions, verifiable worked example (2.0 mm → 1.6 mm = 20% compression; 6 W/m·K, 40×40 mm² → ≈0.167 K/W bulk R), visible author/date provenance, JSON-LD dateModified 2026-10-08. Production HTTP 200, content verified live.

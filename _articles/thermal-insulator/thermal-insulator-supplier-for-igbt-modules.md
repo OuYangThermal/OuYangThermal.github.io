@@ -6,12 +6,22 @@ category_slug: "thermal-insulator"
 category_url: "/thermal-insulator/"
 author: "Ouyang Xiaohui"
 date: 2026-09-13
-updated: 2026-09-13
+updated: 2026-11-30
 pilot_day: 2
 action: CREATE
 primary_keyword: "thermal insulator supplier for IGBT modules"
 search_demand: "Unknown"
 alternate_zh: /zh/igbt-sic/
+contact_message: "Hi Owen, I reviewed the IGBT thermal-insulator qualification guide and would like to benchmark my current insulator under controlled application conditions."
+email_subject: "IGBT Thermal Insulator Qualification — Benchmark Request"
+commercial_url: /china-thermal-interface-material-supplier/
+commercial_label: "Thermal interface material supplier evaluation"
+cta_title: "Need to benchmark your current IGBT insulator?"
+cta_text: "Send the current TDS, target thickness, pressure or assembly gap, electrical requirement and application conditions for a controlled comparison plan."
+cta_label: "Benchmark Your Current TIM"
+cta_url: /benchmark-your-current-tim/
+cta_type: benchmark
+cta_application: igbt-thermal-insulator
 ---
 
 <div class="quick"><strong>Answer first</strong><p>Qualify an IGBT thermal-insulator supplier against the installed electrical, thermal and mechanical interface—not a single conductivity or breakdown-voltage number. Start with the module, heat-sink, fastener and tolerance stack; then compare candidates at controlled thickness, pressure and aging conditions.</p></div>
@@ -42,7 +52,7 @@ For any candidate, separate bulk resistance from contact resistance. A thin film
 
 An IGBT or other power-semiconductor assembly may place an electrically insulating thermal material between a device, baseplate or bus-related component and a grounded cooling structure. The material has to conform well enough to control contact resistance while maintaining the required insulation system.
 
-Create an interface specification before comparing suppliers:
+Create an interface specification before comparing suppliers. Narrow the material family first — gap range, insulation need, rework and tolerance — with the [TIM Selection Tool]({{ '/engineering-resources/tim-selection-tool/' | relative_url }}), then compare candidates against the specification, not against each other's headlines:
 
 | Input | What to document | Why it matters |
 | --- | --- | --- |
@@ -53,7 +63,21 @@ Create an interface specification before comparing suppliers:
 | Environment | Temperature, humidity, vibration, power cycling and contamination | Defines aging and failure screens |
 | Production process | Placement, alignment, rework, inspection and cleanliness | Converts a material property into repeatable assemblies |
 
-The simplified bulk term, `R = t/(kA)`, explains why thickness `t`, conductivity `k` and area `A` matter. A real interface also contains contact resistance, nonuniform pressure, surface roughness and local voids. This is why two materials with the same reported conductivity can produce different device temperatures.
+The simplified bulk term, `R = t/(kA)`, explains why thickness `t`, conductivity `k` and area `A` matter. A real interface also contains contact resistance, nonuniform pressure, surface roughness and local voids. This is why two materials with the same reported conductivity can produce different device temperatures. Work the numbers before ranking candidates: the [Thermal Resistance Calculator]({{ '/engineering-resources/thermal-resistance-calculator/' | relative_url }}) applies the same relation to a stated geometry.
+
+## Worked example — installed bulk resistance of a thin insulating pad
+
+Illustrative inputs, not measured material data and not a product recommendation. A clamped IGBT interface with a thin insulating pad: conductivity 3 W/m·K, installed thickness 0.5 mm, contact area 50 × 50 mm².
+
+- Bulk resistance: R = t/(k·A) = 0.0005 / (3 × 0.0025) ≈ **0.067 K/W**.
+- At 20% compression the same pad installs at 0.4 mm: R = 0.0004 / (3 × 0.0025) ≈ **0.053 K/W**.
+- A thicker insulator for a larger isolation margin (1.0 mm, same area and conductivity): R = 0.001 / (3 × 0.0025) ≈ **0.133 K/W** — twice the thin case.
+
+The arithmetic is verifiable: the isolation margin is always bought with thermal budget, so the selection question is the pair — what isolation does the design require, and what installed thermal resistance does that thickness leave? The same trade-off is worked through as [Case 004: OBC power device insulation]({{ '/benchmark-evidence/obc-power-device-insulation/' | relative_url }}). Compression changes the installed thickness that the isolation margin depends on, so qualify the compressed state, not the nominal thickness — the [Thermal Pad Compression Calculator]({{ '/engineering-resources/thermal-pad-compression-calculator/' | relative_url }}) screens the compression ratio against the installed gap.
+
+### Model assumptions and limits
+
+Steady-state, one-dimensional bulk conduction only; contact resistance, spreading resistance, interface voids and aging are excluded. Inputs are illustrative, not measured material data and not a product recommendation. Results apply only to the stated geometry; changing area, thickness or pressure changes the result. Electrical insulation is not modeled here: breakdown voltage, continuous working voltage, creepage, clearance and aging still require application-level validation with the candidate's verified TDS.
 
 ## Evidence to request from a thermal-insulator supplier
 
@@ -91,9 +115,11 @@ These controls are commercially important because an approved material can still
 
 ## A practical qualification gate plan
 
+Run the gates in order; each gate's evidence feeds the next. The [Second Source Qualification Generator]({{ '/engineering-resources/second-source-qualification-generator/' | relative_url }}) turns the same gates into a project-specific checklist before samples are requested.
+
 ### Gate 1 — Document alignment
 
-Compare the current TDS, safety documentation, drawing, inspection plan, storage conditions, shelf life and change-control statement. Mark every typical value, minimum guarantee and customer-specific limit separately.
+Compare the current TDS, safety documentation, drawing, inspection plan, storage conditions, shelf life and change-control statement. Mark every typical value, minimum guarantee and customer-specific limit separately. Screen candidate TDS values side by side first — the [TIM TDS Comparison Tool]({{ '/engineering-resources/tim-tds-comparison-tool/' | relative_url }}) applies the bulk-resistance check to the values exactly as transcribed, so unlike test methods are not treated as equivalent.
 
 ### Gate 2 — Incoming-material checks
 
@@ -131,6 +157,12 @@ Select cycling, humidity, vibration or other exposures from the real product req
 
 ## Related engineering resources
 
+- [Case 004: OBC power device insulation (engineering analysis)]({{ '/benchmark-evidence/obc-power-device-insulation/' | relative_url }}) — worked bulk-resistance examples for the same isolation-versus-thermal-budget trade-off in an OBC interface
+- [Thermal Resistance Calculator]({{ '/engineering-resources/thermal-resistance-calculator/' | relative_url }})
+- [Thermal Pad Compression Calculator]({{ '/engineering-resources/thermal-pad-compression-calculator/' | relative_url }})
+- [TIM Selection Tool]({{ '/engineering-resources/tim-selection-tool/' | relative_url }})
+- [TIM TDS Comparison Tool]({{ '/engineering-resources/tim-tds-comparison-tool/' | relative_url }})
+- [Second Source Qualification Generator]({{ '/engineering-resources/second-source-qualification-generator/' | relative_url }})
 - [Thermal Insulator overview]({{ '/thermal-insulator/' | relative_url }})
 - [How to select TIM for IGBT and MOSFET]({{ '/power-electronics/how-to-select-tim-for-igbt-and-mosfet/' | relative_url }})
 - [Thermal material testing]({{ '/testing/' | relative_url }})
@@ -141,6 +173,21 @@ Select cycling, humidity, vibration or other exposures from the real product req
 Share the interface drawing, thickness tolerance, clamp condition and required electrical test—not confidential customer information. We can discuss a controlled comparison plan before sampling.
 
 [Discuss Your Application]({{ '/discuss-your-application/' | relative_url }}) · [Benchmark Your Current TIM]({{ '/benchmark-your-current-tim/' | relative_url }}) · [Request a Sample]({{ '/request-sample/' | relative_url }})
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://ouyangthermal.github.io/thermal-insulator/thermal-insulator-supplier-for-igbt-modules/#faq",
+  "mainEntity": [
+    {"@type":"Question","name":"Is the highest dielectric strength automatically best?","acceptedAnswer":{"@type":"Answer","text":"No. The insulation system must meet the electrical requirement, but thermal impedance, mechanical stress, geometry, processing and aging still determine whether the interface is suitable."}},
+    {"@type":"Question","name":"Can a supplier datasheet replace IGBT assembly testing?","acceptedAnswer":{"@type":"Answer","text":"No. Datasheets help screen materials. Final acceptance requires representative surfaces, thickness, pressure, electrical geometry and environmental conditions."}},
+    {"@type":"Question","name":"What should be benchmarked first?","acceptedAnswer":{"@type":"Answer","text":"Start with installed thickness, thermal response, clamp behavior, electrical isolation evidence and conversion quality. Add reliability exposures that match the product risk."}}
+  ]
+}
+</script>
+
+<p>Maintained by Ouyang Xiaohui (Owen Ouyang), Ouyang Thermal. Last reviewed 2026-11-30.</p>
 
 ## References
 
