@@ -2104,6 +2104,42 @@
    "contains_customer_information": false,
    "status": "published",
    "notes": "Frame from the AI-generated 10-second engineering short on Dow 5121C second-source benchmarking method (same fixture, same bond-line thickness, pressure, temperature and method; no drop-in replacement claim). Do not present as a real product photograph or measured result."
+  },
+  {
+   "id": "VID-10",
+   "filename": "engineering-short-ft-bn035-vs-sp2000.jpg",
+   "path": "/assets/videos/engineering-short-ft-bn035-vs-sp2000.jpg",
+   "format": "jpg",
+   "width": 1280,
+   "height": 720,
+   "aspect_ratio": "16:9",
+   "file_size_bytes": 63371,
+   "sha256": "4c0dc36ecc391a3f1c7fa63050c8af877385dc3d96613b0923bec0d2c9b137bc",
+   "content_type": "application-diagram",
+   "authenticity": "generated-engineering-diagram",
+   "source": "project-created",
+   "rights_status": "approved-for-owned-site",
+   "products": [
+    "thermal-pad"
+   ],
+   "applications": [
+    "power-electronics"
+   ],
+   "topics": [
+    "video-poster",
+    "concept-visual"
+   ],
+   "primary_page": "/thermal-interface-materials-video/",
+   "used_on": [
+    "/thermal-interface-materials-video/"
+   ],
+   "alt": "Single thermal gap pad between two metal plates, top plate hovering above the pad",
+   "caption": "Concept visual. AI-generated video frame used as the video poster; not a real product photograph or performance claim.",
+   "reuse_policy": "primary-page-only",
+   "contains_brand": false,
+   "contains_customer_information": false,
+   "status": "published",
+   "notes": "Frame from the AI-generated 10-second engineering short on the Case 001 measured comparison (FT-BN035 0.211 vs SP2000 reference sample 0.267 °C·in²/W at 0.25 mm, ASTM D5470 at about 50 psi; specific to the tested samples and conditions, not a universal superiority claim). Do not present as a real product photograph."
   }
  ]
 }
