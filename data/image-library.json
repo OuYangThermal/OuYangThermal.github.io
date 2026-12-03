@@ -2140,6 +2140,42 @@
    "contains_customer_information": false,
    "status": "published",
    "notes": "Frame from the AI-generated 10-second engineering short on the Case 001 measured comparison (FT-BN035 0.211 vs SP2000 reference sample 0.267 °C·in²/W at 0.25 mm, ASTM D5470 at about 50 psi; specific to the tested samples and conditions, not a universal superiority claim). Do not present as a real product photograph."
+  },
+  {
+   "id": "VID-11",
+   "filename": "engineering-short-ft-bn050-thickness-series.jpg",
+   "path": "/assets/videos/engineering-short-ft-bn050-thickness-series.jpg",
+   "format": "jpg",
+   "width": 1280,
+   "height": 720,
+   "aspect_ratio": "16:9",
+   "file_size_bytes": 39374,
+   "sha256": "757ef89040d9b870219edbf58013746f820309048aab0c9009358c69da677a2f",
+   "content_type": "application-diagram",
+   "authenticity": "generated-engineering-diagram",
+   "source": "project-created",
+   "rights_status": "approved-for-owned-site",
+   "products": [
+    "thermal-pad"
+   ],
+   "applications": [
+    "power-electronics"
+   ],
+   "topics": [
+    "video-poster",
+    "concept-visual"
+   ],
+   "primary_page": "/thermal-interface-materials-video/",
+   "used_on": [
+    "/thermal-interface-materials-video/"
+   ],
+   "alt": "Single thermal gap pad between two metal plates, top plate resting on the pad",
+   "caption": "Concept visual. AI-generated video frame used as the video poster; not a real product photograph or performance claim.",
+   "reuse_policy": "primary-page-only",
+   "contains_brand": false,
+   "contains_customer_information": false,
+   "status": "published",
+   "notes": "Frame from the AI-generated 10-second engineering short on the Case 002 measured thickness series (FT-BN050 0.179 °C·in²/W at 0.21 mm to 0.292 °C·in²/W at 0.52 mm, ASTM D5470 at 50 psi; thinnest sample still cleared 5 kV, ASTM D149; specific to the tested samples and conditions). The tested FT-BN050 sample is white; the footage shows a representative gap pad as illustration. Do not present as a real product photograph."
   }
  ]
 }

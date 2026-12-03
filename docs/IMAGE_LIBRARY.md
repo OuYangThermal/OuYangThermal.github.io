@@ -128,6 +128,7 @@ When page context changes, update the rendered ALT and the manifest `alt` togeth
 | VID-08 | engineering-short-obc-power-device-insulation.jpg | application-diagram | thermal pad | power electronics | /thermal-interface-materials-video/ | published |
 | VID-09 | engineering-short-dow-5121c-second-source.jpg | application-diagram | thermal pad | power electronics | /thermal-interface-materials-video/ | published |
 | VID-10 | engineering-short-ft-bn035-vs-sp2000.jpg | application-diagram | thermal pad | power electronics | /thermal-interface-materials-video/ | published |
+| VID-11 | engineering-short-ft-bn050-thickness-series.jpg | application-diagram | thermal pad | power electronics | /thermal-interface-materials-video/ | published |
 | V19 | thermal-pad-supplier-qualification-12-gate-checklist.webp | engineering-diagram | thermal pad | supplier qualification | /thermal-pad-supplier-china/ | published |
 | V20 | thermal-gel-supplier-dispensing-qualification-flow.webp | engineering-diagram | thermal gel | supplier qualification | /thermal-gel-supplier-china/ | published |
 | V21 | ai-server-800v-dc-power-supply-tim-map.webp | application-diagram | pad, gel, insulator | AI server / 800V DC | /server/thermal-interface-materials-for-ai-server-power-supplies-and-800v-dc/ | published |
