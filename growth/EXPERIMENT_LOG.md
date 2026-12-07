@@ -13,7 +13,8 @@
 - **GSC:** BLOCKED eleventh consecutive week (public /about page, no signed-in property; see GSC_QUERY_LOG.md 2026-12-07). OWNER ACTION stands since 2026-09-29.
 - **AI visibility:** retest 2026-12-07 (4 questions): **Dow Q4 citation did NOT repeat** (0/4 cited); Dow page organic #1 for the third consecutive snapshot. First citation stays a single-snapshot observation. Full table in AI_VISIBILITY_LOG.md.
 - **Shared-clone note:** local tree was 12 commits behind origin/main with the 11-30 work uncommitted-but-identical to origin; differing files (DEMAND_LOG.md +235, OUTREACH_QUEUE.md priority note) were preserved across a reset to origin/main and reapplied — no other run's work lost. DEMAND_LOG.md remains uncommitted (another run's) and is excluded from this push.
-- **Commit / production:** recorded after push below.
+- **Commit:** af1d841 (10 files, +127/−3; verified non-empty via `git diff ee93ca3 origin/main --stat`; DEMAND_LOG.md excluded and preserved uncommitted across the re-sync reset).
+- **Production verified 2026-12-07:** homepage, pillar, benchmark-evidence index, Dow page, sitemap.xml, robots.txt, request-sample, googlebd2df6f2d347ec36.html — all HTTP 200; live content confirmed: "0.104 K/W" 1× and "Last reviewed 2026-12-07" 1× on the pillar, "Screen before you benchmark" 1× on the library index, pillar present in sitemap.xml.
 - **Result:** pending — watch Batch 7 replies; follow-up #2 window 2026-12-12 – 2026-12-14; next AI retest checks whether Q4 citation returns.
 
 ## 2026-11-30 — Weekly growth loop: IGBT insulator money page + Case 005 (optical non-silicone pad) + FIRST AI CITATION
