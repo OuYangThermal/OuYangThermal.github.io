@@ -1,5 +1,7 @@
 # Outreach Queue & Pipeline
 
+**Batch 7 follow-up #1 SENT 2026-12-07** (Troy-Technical message 1a24f487a5810658, igor'sLAB message 1a24f4886789f78b; To verified both). Follow-up #2 (final) drafts prepared as Batch 8 #15/#16, send window 2026-12-12 – 2026-12-14 if no reply.
+
 **Authorization (2026-09-27, user):** autonomous sending is APPROVED for low-risk,
 normal, real B2B engineering content/link outreach. No per-email approval needed.
 Prepare → 4-question check → send → record → follow up (max 2) → stop on refusal.
@@ -81,8 +83,8 @@ Parked 2026-11-16: Electropages (electropages.com/submit-pr — welcomes technic
 
 | # | Target | Type | Why them | Resource pitched | Contact (verified) | Status |
 |---|---|---|---|---|---|---|
-| 13 | Troy-Technical | Resource suggestion | Independent engineer-run site that covers TIM requirement guides (AI chips) and links source guides inline — just linked Sheen's AI-chip TIM guide | Case 005 (optical-module non-silicone pad) + IGBT insulator worked examples | info@troy-technical.jp (published on their own article page, "Contact info@troy-technical.jp") | **SENT 2026-11-30** (message 1a22b4fdb6f79943; To verified info@troy-technical.jp). Follow-up #1 due 2026-12-05 – 2026-12-07 if no reply |
-| 14 | igor'sLAB | Resource suggestion | Independent ASTM D5470 measured-data publisher (thermal paste/pad test station + database); basics article "Why a good thermal paste needs more than just a high W/mK value" is exactly our R = t/(kA) lesson; explicitly invites manufacturers to contact by email | Thermal Resistance Calculator + Thermal Conductivity vs Thermal Resistance comparison + Case 001/002 measured data | igor@igorslab.de (published on igorslab.de About page) | **SENT 2026-11-30** (message 1a22b50078ff0304; To verified igor@igorslab.de). Follow-up #1 due 2026-12-05 – 2026-12-07 if no reply. Pitch is resource-link only — do NOT offer samples (he tests pastes; we offer methodology + measured-data cases) |
+| 13 | Troy-Technical | Resource suggestion | Independent engineer-run site that covers TIM requirement guides (AI chips) and links source guides inline — just linked Sheen's AI-chip TIM guide | Case 005 (optical-module non-silicone pad) + IGBT insulator worked examples | info@troy-technical.jp (published on their own article page, "Contact info@troy-technical.jp") | **SENT 2026-11-30** (message 1a22b4fdb6f79943; To verified info@troy-technical.jp). Follow-up #1 SENT 2026-12-07 (1a24f487a5810658); follow-up #2 due 2026-12-12 – 2026-12-14 |
+| 14 | igor'sLAB | Resource suggestion | Independent ASTM D5470 measured-data publisher (thermal paste/pad test station + database); basics article "Why a good thermal paste needs more than just a high W/mK value" is exactly our R = t/(kA) lesson; explicitly invites manufacturers to contact by email | Thermal Resistance Calculator + Thermal Conductivity vs Thermal Resistance comparison + Case 001/002 measured data | igor@igorslab.de (published on igorslab.de About page) | **SENT 2026-11-30** (message 1a22b50078ff0304; To verified igor@igorslab.de). Follow-up #1 SENT 2026-12-07 (1a24f4886789f78b); follow-up #2 due 2026-12-12 – 2026-12-14. Pitch is resource-link only — do NOT offer samples (he tests pastes; we offer methodology + measured-data cases) |
 
 Parked 2026-11-30: Sheen (sheenthermal.com — direct Chinese competitor; tina@u-sheen.com is published on every guide page, but pitching a competitor is excluded like NEDC/Krayden; study only), Weetect (weetect.com — organic #1 for "Best thermal gap pad manufacturer" in the 2026-11-30 snapshot, "Top Thermal Gap Pad Manufacturers & Suppliers in the USA" listicle; no verifiable editorial/cooperation email found this run — park until a contact is verified), ECOM.cz (sales@ecom.cz published — Czech distributor stocking Sheen; competitor-distributor fit too weak, like Krayden — park).
 
@@ -104,3 +106,12 @@ Owen Ouyang — Ouyang Thermal (ouyangthermal.github.io), Thermal Management Sol
 - Full email text for every send lives in OUTREACH_LOG.md (audit trail).
 - Bans: impersonation, fake reviews/testimonials/test data/cases/certs, fake engineer identity, unauthorized price/lead-time promises, paid links, PBN, comment/forum spam, fake accounts, captcha bypass.
 - Still needs user approval: payment, contracts, legal statements, major commitments in user's personal identity, pricing/payment terms/exclusivity, captchas/2FA, unverifiable company info, unverified customer/cert/test data.
+
+## Queue — Batch 8 (prepared 2026-12-07; full text in OUTREACH_LOG.md)
+
+| # | Target | Type | Why them | Resource pitched | Contact (verified) | Status |
+|---|---|---|---|---|---|---|
+| 15 | Troy-Technical | Follow-up #2 (final) | First pitch 2026-11-30 + follow-up #1 2026-12-07, no reply/bounce returned | Benchmark Evidence Library | info@troy-technical.jp (verified) | PREPARED; send 2026-12-12 – 2026-12-14 if no reply |
+| 16 | igor'sLAB | Follow-up #2 (final) | First pitch 2026-11-30 + follow-up #1 2026-12-07, no reply/bounce returned | Benchmark Evidence Library (measured Case 001/002) | igor@igorslab.de (verified) | PREPARED; send 2026-12-12 – 2026-12-14 if no reply; resource-link only, no sample offer |
+
+Parked 2026-12-07: Manufacturing Outlook (themanufacturingoutlook.com — feature-story media, sales/marketing inboxes, pay-to-play pattern; excluded under paid-links ban), Power Electronics News (powerelectronicsnews.com — thermal-design coverage fits, but no verifiable editorial email found; never guess), MDPI Energies / Frontiers in Thermal Engineering special issues (APC journal route, not engineering-resource outreach).

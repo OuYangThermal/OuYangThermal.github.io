@@ -1,5 +1,11 @@
 # Wins — confirmed only, no vanity metrics
 
+## 2026-12-07
+
+- **Dow page organic #1, third consecutive snapshot** (2026-11-23, 11-30, 12-07) for "Alternative to Dow 5121C thermal pad" in live Google tests (Colorado Springs location, signed out). Snapshot observation, not a confirmed ranking.
+- **Correction to the 2026-11-30 entry below:** the first AI citation did NOT repeat in the 2026-12-07 retest (0 of 4 questions cited). It remains a single-snapshot observation, not a stable win.
+- Batch 7 follow-up #1 sent to Troy-Technical and igor'sLAB (To verified both); pillar page refreshed with worked example + compression-calculator and Case 003–005 links; Benchmark Evidence Library index gained screening-tool links. GSC still blocked (eleventh week).
+
 ## 2026-11-30
 
 - **FIRST CONFIRMED AI CITATION (snapshot, not yet a stable win):** Google AI Overviews retest 2026-11-30 — Ouyang Thermal is cited in the "Alternative to Dow 5121C thermal pad" AI Overview: inline link "Ouyang Thermal's Dow 5121C Alternative Evaluation" in the Qualification-testing section, first entry in the source list, plus the pillar page ("China Thermal Interface Material Supplier | Ouyang Thermal") in Related links. First brand mention in any AI answer since the 2026-09-27 baseline (8 retests). The Dow page also holds organic #1 for its exact query for the second consecutive snapshot (2026-11-23 and 2026-11-30). Recorded as a snapshot observation — the citation must repeat in the next retest before it counts as a stable win. The Dow page's grease-form clarification (verified Dow TDS values, 2.8 W/m·K / 0.09 °C·cm²/W at 40 psi) was added the same run; whether it helps the citation hold is unproven.

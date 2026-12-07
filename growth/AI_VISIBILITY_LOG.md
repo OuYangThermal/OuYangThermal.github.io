@@ -251,3 +251,22 @@ Retest executed on perplexity.ai (no login): all three answers fully generated, 
 2. Q1 has had four different organic top-5 sets in four snapshots — the "best manufacturer" intent is genuinely unstable; our pad money page still does not appear. No page change justified by this snapshot alone.
 3. Q2/Q3 citation sets are stable in character (distributor/manufacturer product hubs; Kitagawa/JARO/T-Global hold the silicone-free organic top 3). Indexation remains the first gate (GSC still blocked — sitemap/index status unverifiable for the tenth week).
 4. Next retest next cycle: confirm whether the Q4 citation repeats before recording it as a stable win in WINS.md.
+
+## Retest 2026-12-07 — Google AI Overviews (4 questions, no login) — Dow citation did NOT repeat
+
+- Live-browser run 2026-12-07 14:54–14:55 CST, plain google.com English queries (hl=en, signed-out; footer location Colorado Springs, CO). AI Overview rendered for all four; each fully expanded before recording. One Google "unusual traffic" check on Q1 cleared via reCAPTCHA; no sign-in, no settings changed. Single snapshot, not a ranking.
+- **Q4 citation did NOT repeat:** Ouyang Thermal is NOT mentioned or cited in any of the 4 AI Overviews or source lists this snapshot — including "Alternative to Dow 5121C thermal pad", where the Dow page again holds **organic #1 (third consecutive snapshot: 2026-11-23, 11-30, 12-07)** but is absent from the Overview's 7 sources (Krayden, Gallop Innotek, Dow, Tom's Hardware, YouTube, Nerd Techy). The 2026-11-30 first citation therefore remains a single-snapshot observation, NOT a stable win; WINS.md updated accordingly.
+- Q1 organic top 5 turned over again (NEDC, Laird, Marian blog, Parker, Henkel — fifth different set in five snapshots). Q2: Kitagawa/JARO/T-Global hold top 3, Sheen now #4. Q3 stable character (Tocco, Polymer Science, Saint-Gobain, Sika, Elkem).
+
+| Date | Engine | Question | Ouyang cited in AI Overview? | AI Overview brands/sources | Top 5 organic |
+|---|---|---|---|---|---|
+| 2026-12-07 | Google AI Overviews | Best thermal gap pad manufacturer | No | Henkel/Bergquist, Laird, Parker Chomerics, Honeywell, Thermal Grizzly; NEDC, Laird, Parker, Henkel, Krayden, Ellsworth (11 sources) | NEDC; Laird; Marian blog; Parker; Henkel |
+| 2026-12-07 | Google AI Overviews | Silicone free thermal pad supplier | No | Kitagawa, LiPOLY, GLPOLY, Jaro, 3M, Amec Thermasol; Kitagawa, JARO, DigiKey, LiPOLY, GLPOLY, NEDC (12 sources) | Kitagawa; JARO; T-Global; Sheen; NEDC |
+| 2026-12-07 | Google AI Overviews | Thermal interface material supplier for EV battery | No | Boyd, Polymer Science, Saint-Gobain, DuPont, Sika, H.B. Fuller, Elkem; Polymer Science, Tocco, Sika, Elkem, Saint-Gobain, DuPont (14 sources) | Tocco; Polymer Science; Saint-Gobain; Sika; Elkem |
+| 2026-12-07 | Google AI Overviews | Alternative to Dow 5121C thermal pad | No (did not repeat 11-30) | Dow/DOWSIL TC-5121C, TC-5021, TC-5026, Arctic Silver 5; Krayden, Gallop Innotek, Dow, Tom's Hardware (7 sources) | **ouyangthermal.github.io (#1, third consecutive)**; Weetect; Biesterfeld; Tom's Hardware forums; Reddit |
+
+### Reads (hypotheses, not facts)
+
+1. AI citation is volatile at our scale: cited once (11-30), absent the next snapshot (12-07), while organic #1 held three snapshots running. Organic position is the steadier signal; citation needs repeated appearance before it is recorded as stable.
+2. Q4's Overview source set shrank to 7 and leaned consumer/DIY (Tom's Hardware, YouTube, Arctic Silver) — the Overview's framing oscillates between qualification-testing (11-30, when we were cited) and grease-substitute shopping (12-07). Our page matches the first framing; nothing to change on the page from this snapshot alone (rank protection: organic #1).
+3. Q1 remains ownerless (five different top-5 sets); Q2/Q3 citation sets stable. Indexation remains the first gate (GSC blocked, eleventh week).

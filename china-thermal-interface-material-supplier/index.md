@@ -4,7 +4,7 @@ description: "China thermal interface material supplier evaluation: thermal pads
 permalink: /china-thermal-interface-material-supplier/
 alternate_zh: /zh/thermal-interface-materials/
 author: Ouyang Xiaohui
-updated: 2026-09-28
+updated: 2026-12-07
 commercial_contact: true
 contact_message: "Hi Ouyang, I'm looking for a thermal interface material supplier in China. Could you help me evaluate a suitable solution? Source: China TIM Supplier Evaluation"
 email_subject: "Thermal Material Inquiry – China Supplier"
@@ -64,6 +64,8 @@ Thermal conductivity, expressed in W/m·K, is a material property measured under
 **R = t / (kA)**
 
 where `t` is thickness in metres, `k` is conductivity in W/m·K and `A` is contact area in m². A real assembly also contains contact resistances and non-uniform pressure, so the equation is a screening model rather than a complete product prediction. Screen a candidate at your own bond-line thickness and area with the [Thermal Resistance Calculator]({{ '/engineering-resources/thermal-resistance-calculator/' | relative_url }}).
+
+**Worked screening example (illustrative, not product data).** A 6 W/m·K layer at 1.0 mm over a 40×40 mm² contact area has a bulk resistance of R = 0.001 / (6 × 0.0016) ≈ **0.104 K/W** — about 2.1 K of temperature drop at 20 W before contact resistance. Halving the installed thickness to 0.5 mm halves the bulk term to ≈ **0.052 K/W** (≈1.0 K at 20 W), the same improvement as doubling conductivity at the original thickness. That is why gap control and compression usually move the result more than a headline W/m·K upgrade. Check your own gap and compression window with the [Thermal Pad Compression Calculator]({{ '/engineering-resources/thermal-pad-compression-calculator/' | relative_url }}), and see the same arithmetic worked through for PCS, OBC and optical-module interfaces in [Case 003]({{ '/benchmark-evidence/pcs-power-module-tim-selection/' | relative_url }}), [Case 004]({{ '/benchmark-evidence/obc-power-device-insulation/' | relative_url }}) and [Case 005]({{ '/benchmark-evidence/optical-module-non-silicone-pad/' | relative_url }}) (engineering analyses with stated assumptions, no measured data).
 
 Request the test method, specimen preparation, direction, pressure and temperature behind each value. ASTM D5470 is commonly referenced for steady-state thermal transmission measurements, but ASTM notes that its idealized heat flow does not directly reproduce most applications. Controlled side-by-side testing in representative hardware remains necessary.
 
@@ -159,6 +161,8 @@ They may be relevant when the application owner or program requires formal produ
 - [China Thermal Pad Supplier Evaluation]({{ '/thermal-pad-supplier-china/' | relative_url }})
 - [China Thermal Gel Supplier Evaluation]({{ '/thermal-gel-supplier-china/' | relative_url }})
 - [AI Server Power Supply and 800V DC TIM]({{ '/server/thermal-interface-materials-for-ai-server-power-supplies-and-800v-dc/' | relative_url }})
+- [Benchmark Evidence Library]({{ '/benchmark-evidence/' | relative_url }}) — measured Case 001/002 data plus worked engineering analyses (Case 003 PCS, Case 004 OBC insulation, Case 005 optical-module non-silicone pad), each with stated assumptions and limits
+- [Thermal Pad Compression Calculator]({{ '/engineering-resources/thermal-pad-compression-calculator/' | relative_url }}) — compression ratio and installed-thickness screening for a defined gap
 - [TIM Selection Tool]({{ '/engineering-resources/tim-selection-tool/' | relative_url }})
 - [Thermal Resistance Calculator]({{ '/engineering-resources/thermal-resistance-calculator/' | relative_url }}) — screen bulk thermal resistance from conductivity, bond-line thickness and area
 - [TIM TDS Comparison & Benchmark Tool]({{ '/engineering-resources/tim-tds-comparison-tool/' | relative_url }})
@@ -171,6 +175,8 @@ If you are evaluating a TIM supplier or second source, [Discuss a TIM Benchmark]
 ## Technical reference
 
 - [ASTM D5470-17(2024)](https://store.astm.org/standards/d5470), Standard Test Method for Thermal Transmission Properties of Thermally Conductive Electrical Insulation Materials.
+
+*Maintained by Ouyang Xiaohui (Owen Ouyang), Ouyang Thermal. Last reviewed 2026-12-07. Worked examples on this page are illustrative calculations with stated assumptions, not measured product data.*
 
 {% include contact-card.html subject="Thermal Interface Material Supplier Evaluation" %}
 

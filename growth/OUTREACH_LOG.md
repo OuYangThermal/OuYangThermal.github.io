@@ -674,3 +674,47 @@ Subject: R = t/(k·A) worked examples for your "more than just a high W/mK value
 - **Troy-Technical (#13) SENT 2026-11-30** (message 1a22b4fdb6f79943, thread 1a22b4fdb6f79943; explicit-To `+send`; final sent message confirms To: info@troy-technical.jp — delivery to the intended recipient verified, not just Sent-box presence). Text as prepared 2026-11-30 (Batch 7 #13). Follow-up #1 due 2026-12-05 – 2026-12-07 if no reply.
 - **igor'sLAB (#14) SENT 2026-11-30** (message 1a22b50078ff0304, thread 1a22b50078ff0304; explicit-To `+send`; final sent message confirms To: igor@igorslab.de). Text as prepared 2026-11-30 (Batch 7 #14). Follow-up #1 due 2026-12-05 – 2026-12-07 if no reply.
 - First successful GEO sends since 2026-11-16 (TECHSiL/RayPCB first pitches). Gmail send path working; both sends used explicit-To `+send` per the 2026-11-23 misdelivery lesson — no `+reply` to own sent messages was used.
+
+## 2026-12-07 — Batch 7 follow-up #1 SENDS COMPLETED (window last day)
+
+- **Pre-send check (2026-12-07 ~14:58 CST):** Gmail +triage returned no messages from troy-technical.jp, igorslab.de, techsil.co.uk, raypcb.com or pcbway.com after 2026-11-30, and no mailer-daemon bounces after 2026-11-30 (caveat: CLI triage search is unreliable for very new mail — recorded as "no match returned", not proof of no reply).
+- **Troy-Technical (#13) follow-up #1 SENT 2026-12-07** (message 1a24f487a5810658; explicit-To `+send`; final sent message confirms To: info@troy-technical.jp). Text as drafted 2026-12-07 (hidden_files batch7 drafts). Follow-up #2 (final, max-2 rule) due 2026-12-12 – 2026-12-14 if no reply.
+- **igor'sLAB (#14) follow-up #1 SENT 2026-12-07** (message 1a24f4886789f78b; explicit-To `+send`; To verified igor@igorslab.de). Resource-link only, no sample offer. Follow-up #2 due 2026-12-12 – 2026-12-14 if no reply.
+- **HELD unchanged:** TECHSiL/RayPCB follow-up #1 re-send (user nod pending; follow-up #2 NOT due), PCBWay follow-up #1 (user decision pending), Batch 5 editorial drafts Bodo's B1 / PCBWay P1 PREPARED ONLY for Monday approval list.
+- **Batch 8 prepared:** follow-up #2 (final) drafts for Troy-Technical and igor'sLAB below; new-target check parked three outlets (Manufacturing Outlook — feature-story media with sales/marketing inboxes, pay-to-play pattern, excluded under paid-links ban; Power Electronics News — no verifiable editorial email found, never guess; MDPI/Frontiers special issues — APC journal route, not engineering-resource outreach).
+
+### Follow-up #15 — Troy-Technical follow-up #2 (final; to info@troy-technical.jp; send window 2026-12-12 – 2026-12-14 if no reply)
+
+Subject: Re: Worked optical-module TIM examples for your TIM requirement guides
+
+> Hi Troy-Technical team,
+>
+> Last note from me on this. If a companion link ever fits your TIM requirement guides, the Benchmark Evidence Library collects our measured cases (Case 001/002, ASTM D5470 conditions stated) and worked engineering analyses (Case 003–005) in one place:
+> https://ouyangthermal.github.io/benchmark-evidence/
+>
+> No reply needed either way — thanks for the guides, they are a useful reference.
+>
+> Best regards,
+> Owen Ouyang
+> Ouyang Thermal | Thermal Management Solutions
+> https://ouyangthermal.github.io
+
+**Status:** PREPARED 2026-12-07. Final follow-up (max 2); stop on refusal/bounce; explicit-To `+send` only.
+
+### Follow-up #16 — igor'sLAB follow-up #2 (final; to igor@igorslab.de; send window 2026-12-12 – 2026-12-14 if no reply)
+
+Subject: Re: R = t/(k·A) worked examples for your "more than just a high W/mK value" readers
+
+> Hi Igor,
+>
+> Last note from me on this. Our measured ASTM D5470 cases (Case 001: FT-BN035 vs an SP2000 reference sample; Case 002: thickness series) are published with conditions and limits stated, in case they are ever useful alongside your own test-station data:
+> https://ouyangthermal.github.io/benchmark-evidence/
+>
+> No reply needed either way.
+>
+> Best regards,
+> Owen Ouyang
+> Ouyang Thermal | Thermal Management Solutions
+> https://ouyangthermal.github.io
+
+**Status:** PREPARED 2026-12-07. Final follow-up (max 2); resource-link only, no sample offer; explicit-To `+send` only.

@@ -128,3 +128,10 @@
 - This is the ninth consecutive weekly GSC read blocked by the expired session (2026-09-29, 10-08, 10-12, 10-19, 10-27, 11-02, 11-09, 11-16, 11-23). The 2026-11-09 hypothesis (a different window/profile holds the restored session) is not confirmed by this run either: the delegated window started empty and the chooser showed the account signed out.
 - Standing baseline (last validated full read 2026-09-28): 5 clicks / 24 impressions / avg CTR 20.8% / avg position 8.8; data 2026-09-09 → 2026-09-25; all US, all homepage. Supplementary user-observed read 2026-11-09 13:18 (last 3 months): 6 clicks / 27 impressions / avg CTR 22.2% / avg position 8.4; sitemap re-submitted 2026-11-09; 6 URLs requested for indexing (homepage confirmed indexed; 5 commercial pages queued, not yet indexed at request time).
 - OWNER ACTION (standing since 2026-09-29): user signs in to Google once in the managed browser (in the same window/profile the delegated tasks use); next run retries the full Performance + Links read.
+
+## 2026-12-07 — GSC read BLOCKED (login session still expired; direct observation)
+
+- Live-browser check 14:54–14:55 CST: search.google.com/search-console redirected to the public /about page ("Improve your performance on Google Search", "Start now" button); no account chooser appeared this time and the property did not open signed in. No sign-in attempted per policy; no settings changed. No Performance, Links, sitemap, index or AI-report data could be recorded — do NOT report "no new queries/backlinks" as a finding.
+- Eleventh consecutive weekly GSC read blocked by the expired session (2026-09-29, 10-08, 10-12, 10-19, 10-27, 11-02, 11-09, 11-16, 11-23, 11-30, 12-07).
+- Standing baseline (last validated full read 2026-09-28): 5 clicks / 24 impressions / avg CTR 20.8% / avg position 8.8. Supplementary user-observed read 2026-11-09: 6 clicks / 27 impressions / avg CTR 22.2% / avg position 8.4; sitemap re-submitted 2026-11-09.
+- OWNER ACTION (standing since 2026-09-29): user signs in to Google once in the managed browser (same window/profile the delegated tasks use); next run retries the full Performance + Links read.

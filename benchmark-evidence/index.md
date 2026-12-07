@@ -2,6 +2,7 @@
 title: "OUYANG THERMAL Benchmark Evidence Library"
 description: "Original engineering test evidence for comparative thermal interface material evaluation, second-source qualification and application validation."
 permalink: /benchmark-evidence/
+updated: 2026-12-07
 ---
 
 <div class="quick"><strong>Answer first</strong><p>This library publishes carefully scoped engineering evidence for thermal interface material comparison. Each case separates measured data from interpretation, identifies the stated methods and conditions, and explains what still requires application-level validation.</p></div>
@@ -44,7 +45,13 @@ Use a case as a source node for a controlled benchmark—not as a universal equi
 
 Future cases will follow the same evidence, privacy, provenance and limitation rules. Case numbers do not imply customer approval, certification or production qualification.
 
+## Screen before you benchmark
+
+Use the free engineering tools to size the interface before committing to a bench test: the [Thermal Resistance Calculator]({{ '/engineering-resources/thermal-resistance-calculator/' | relative_url }}) estimates bulk resistance R = t/(k·A) at your bond-line thickness and area; the [Thermal Pad Compression Calculator]({{ '/engineering-resources/thermal-pad-compression-calculator/' | relative_url }}) checks the compression window for a defined gap; the [TIM Selection Tool]({{ '/engineering-resources/tim-selection-tool/' | relative_url }}) maps application constraints to material families; and the [TIM TDS Comparison Tool]({{ '/engineering-resources/tim-tds-comparison-tool/' | relative_url }}) normalizes candidate datasheet values before any side-by-side test. Each tool states its model assumptions and limits — screening output is not qualification evidence.
+
 ## Continue an evaluation
 
 [Benchmark Your Current TIM]({{ '/benchmark-your-current-tim/' | relative_url }}), use the [Second Source Qualification Generator]({{ '/engineering-resources/second-source-qualification-generator/' | relative_url }}), or [Discuss Your Application]({{ '/discuss-your-application/' | relative_url }}).
 
+
+*Maintained by Ouyang Xiaohui (Owen Ouyang), Ouyang Thermal. Last reviewed 2026-12-07. Case 001/002 publish internal comparative test data under stated conditions; Case 003–005 are engineering analyses with illustrative calculations and no measured data.*
