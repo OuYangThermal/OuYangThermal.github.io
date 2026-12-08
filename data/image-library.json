@@ -2212,6 +2212,42 @@
    "contains_customer_information": false,
    "status": "published",
    "notes": "Frame from the AI-generated 10-second engineering short on Case 005: a non-silicone label describes construction, not a cleanliness test result; cleanliness needs a defined test, stated volatile or extractable limit and acceptance criterion. No cleanliness or outgassing value is claimed. Do not present as a real product photograph."
+  },
+  {
+   "id": "VID-13",
+   "filename": "engineering-short-hv-breakdown-thickness.jpg",
+   "path": "/assets/videos/engineering-short-hv-breakdown-thickness.jpg",
+   "format": "jpg",
+   "width": 1280,
+   "height": 720,
+   "aspect_ratio": "16:9",
+   "file_size_bytes": 37605,
+   "sha256": "4dcc91c5448649e894c0caa465665bd694562d08e0dbed4a591b7e7fd2c4a68c",
+   "content_type": "application-diagram",
+   "authenticity": "generated-engineering-diagram",
+   "source": "project-created",
+   "rights_status": "approved-for-owned-site",
+   "products": [
+    "thermal-pad"
+   ],
+   "applications": [
+    "power-electronics"
+   ],
+   "topics": [
+    "video-poster",
+    "concept-visual"
+   ],
+   "primary_page": "/thermal-interface-materials-video/",
+   "used_on": [
+    "/thermal-interface-materials-video/"
+   ],
+   "alt": "Single thermal gap pad on a metal plate before the top plate lowers onto it",
+   "caption": "Concept visual. AI-generated video frame used as the video poster; not a real product photograph or performance claim.",
+   "reuse_policy": "primary-page-only",
+   "contains_brand": false,
+   "contains_customer_information": false,
+   "status": "published",
+   "notes": "Frame from the AI-generated 10-second engineering short on high-voltage insulation pads: breakdown voltages of up to 20 kV under DC load are marketed (Parker Chomerics CHO-THERM HV announcement, 17 March 2026, 1.1-3.3 W/m-K), but the number is only comparable with specimen thickness and test method, and breakdown voltage is not a qualified continuous working voltage. No breakdown or working-voltage value for our own materials is claimed. Do not present as a real product photograph."
   }
  ]
 }
