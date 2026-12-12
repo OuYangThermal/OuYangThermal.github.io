@@ -2284,6 +2284,42 @@
    "contains_customer_information": false,
    "status": "published",
    "notes": "Frame from the AI-generated 10-second engineering short on TIM rework after separation: reattaching with previously used TIM can trap air and increase thermal resistance (NVIDIA developer forum staff answer, December 2026, Jetson Orin AGX dev kit question); proper rework removes old material from both surfaces and fits fresh material sized to the measured gap. Do not present as a real product photograph."
+  },
+  {
+   "id": "VID-15",
+   "filename": "engineering-short-vertical-slump-stays-put.jpg",
+   "path": "/assets/videos/engineering-short-vertical-slump-stays-put.jpg",
+   "format": "jpg",
+   "width": 1280,
+   "height": 720,
+   "aspect_ratio": "16:9",
+   "file_size_bytes": 41151,
+   "sha256": "95c20f7d7fd90f9c307f34abebb852ef1ee10385ddf1275b3b9b46addb5eb32b",
+   "content_type": "application-diagram",
+   "authenticity": "generated-engineering-diagram",
+   "source": "project-created",
+   "rights_status": "approved-for-owned-site",
+   "products": [
+    "thermal-pad"
+   ],
+   "applications": [
+    "power-electronics"
+   ],
+   "topics": [
+    "video-poster",
+    "concept-visual"
+   ],
+   "primary_page": "/thermal-interface-materials-video/",
+   "used_on": [
+    "/thermal-interface-materials-video/"
+   ],
+   "alt": "Thin light gray-blue thermal gap pad sheet on a metal plate with a second plate above it",
+   "caption": "Concept visual. AI-generated video frame used as the video poster; not a real product photograph or performance claim.",
+   "reuse_policy": "primary-page-only",
+   "contains_brand": false,
+   "contains_customer_information": false,
+   "status": "published",
+   "notes": "Frame from the AI-generated 10-second engineering short on vertical-mount gel slump: Parker Chomerics THERM-A-GAP GEL 75VT (7.5 W/m·K, Vertical Tackiness for ADAS vertical mounts) frames the question; footage shows a representative gap pad as illustration, not the gel. Do not present as a real product photograph."
   }
  ]
 }
