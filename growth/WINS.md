@@ -95,3 +95,7 @@
 
 - Batch 4 GEO engineering outreach SENDS COMPLETED: TECHSiL (message 1a1e32ecc3aee80f, 15:07 CST) and RayPCB (message 1a1e32f2dba63945, 15:08 CST), both Sent-box verified — first successful GEO sends since 2026-10-08; the Gmail send path works again. Correction recorded: the 2026-11-09 "drafts LOST" claim was a list miss; the 2026-10-27 originals were the drafts sent.
 - Thermal Grease hub upgraded from an 18-line stub to a selection guide with a verified Henkel TGR 5000SF anchor and a worked impedance check; Case 003 (PCS power module engineering analysis) created and listed in the Benchmark Evidence Library. Commit 73450ad (9 files, +399/−4, diff verified non-empty); build PASS, check_site.py PASS, production HTTP 200 on all checked URLs with live content confirmed.
+
+## 2026-12-14 (observation, not yet a stable win)
+
+- Dow 5121C page: organic #1 for "Alternative to Dow 5121C thermal pad" in four consecutive weekly snapshots (2026-11-23, 11-30, 12-07, 12-14); AI Overview citation in 2 of the last 3 snapshots (2026-11-30 inline + first source; 2026-12-14 source list). Recorded as a strengthening observation — "stable citation" still requires consecutive repetition.

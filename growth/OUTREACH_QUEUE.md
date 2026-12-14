@@ -111,7 +111,7 @@ Owen Ouyang — Ouyang Thermal (ouyangthermal.github.io), Thermal Management Sol
 
 | # | Target | Type | Why them | Resource pitched | Contact (verified) | Status |
 |---|---|---|---|---|---|---|
-| 15 | Troy-Technical | Follow-up #2 (final) | First pitch 2026-11-30 + follow-up #1 2026-12-07, no reply/bounce returned | Benchmark Evidence Library | info@troy-technical.jp (verified) | PREPARED; send 2026-12-12 – 2026-12-14 if no reply |
-| 16 | igor'sLAB | Follow-up #2 (final) | First pitch 2026-11-30 + follow-up #1 2026-12-07, no reply/bounce returned | Benchmark Evidence Library (measured Case 001/002) | igor@igorslab.de (verified) | PREPARED; send 2026-12-12 – 2026-12-14 if no reply; resource-link only, no sample offer |
+| 15 | Troy-Technical | Follow-up #2 (final) | First pitch 2026-11-30 + follow-up #1 2026-12-07, no reply/bounce returned | Benchmark Evidence Library | info@troy-technical.jp (verified) | **SENT 2026-12-14** (message 1a2735c43405ded6; To verified info@troy-technical.jp). Final follow-up — thread CLOSED unless reply |
+| 16 | igor'sLAB | Follow-up #2 (final) | First pitch 2026-11-30 + follow-up #1 2026-12-07, no reply/bounce returned | Benchmark Evidence Library (measured Case 001/002) | igor@igorslab.de (verified) | **SENT 2026-12-14** (message 1a2735c522fa5cca; To verified igor@igorslab.de). Final follow-up — thread CLOSED unless reply |
 
 Parked 2026-12-07: Manufacturing Outlook (themanufacturingoutlook.com — feature-story media, sales/marketing inboxes, pay-to-play pattern; excluded under paid-links ban), Power Electronics News (powerelectronicsnews.com — thermal-design coverage fits, but no verifiable editorial email found; never guess), MDPI Energies / Frontiers in Thermal Engineering special issues (APC journal route, not engineering-resource outreach).

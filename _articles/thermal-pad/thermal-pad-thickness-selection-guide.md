@@ -6,7 +6,7 @@ category_slug: "thermal-pad"
 category_url: "/thermal-pad/"
 author: "Ouyang Xiaohui"
 date: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-14
 ---
 
 <div class="quick"><strong>Quick answer</strong><p>Thickness selection is a tolerance and mechanics problem before a catalog choice.</p></div>
@@ -42,6 +42,20 @@ Thermal conductivity describes heat transport through material. The installed in
 
 Also record temperature range, surface finish, vibration or power cycling, material compatibility, inspection, rework, storage, lot control, and any applicable regulatory requirement. A supplier typical value is not a universal guarantee.
 
+## Worked example: sizing thickness from a gap range (illustrative)
+
+Suppose measurement of representative assemblies gives a gap of **1.2 mm nominal, 1.0–1.4 mm across the tolerance stack**, over a 40 × 40 mm contact area, and a candidate pad rated 6 W/m·K. A **1.5 mm** nominal pad would install at:
+
+| Assembly corner | Installed thickness | Compression of 1.5 mm pad | Bulk resistance R = t/(kA), k = 6 W/m·K, A = 40 × 40 mm² |
+| --- | --- | --- | --- |
+| Minimum gap | 1.0 mm | ≈33% | ≈0.104 K/W |
+| Nominal gap | 1.2 mm | 20% | ≈0.125 K/W |
+| Maximum gap | 1.4 mm | ≈7% | ≈0.146 K/W |
+
+Read the corners, not the nominal: at maximum gap the pad is barely compressed (≈7%), so contact resistance — which this bulk-only calculation excludes — may dominate and contact itself must be verified; at minimum gap, ≈33% compression must be checked against the pad's force–deflection curve and the component's allowable load. If either corner fails, the fix is a different nominal thickness or hardness, not a higher headline W/m·K. Run your own numbers with the [Thermal Resistance Calculator]({{ '/engineering-resources/thermal-resistance-calculator/' | relative_url }}) and the [Thermal Pad Compression Calculator]({{ '/engineering-resources/thermal-pad-compression-calculator/' | relative_url }}); measured thickness-series behavior is published in [Case 002]({{ '/benchmark-evidence/ft-bn050-thermal-resistance-vs-thickness/' | relative_url }}).
+
+**Model assumptions and limits:** steady-state, one-dimensional bulk conduction only; contact resistance, spreading, hardness, and temperature dependence are excluded, so these values screen candidates — they do not predict installed ΔT or qualify a part. This is an illustrative calculation, not measured product data.
+
 ## Application example
 
 Measure representative housings and populated boards, then build tolerance-corner samples.
@@ -65,4 +79,6 @@ Ranking only by W/m·K; mixing data from different methods; ignoring tolerance a
 - [ISO 22007-2:2022](https://www.iso.org/standard/81836.html), Plastics — Determination of thermal conductivity and thermal diffusivity — Part 2: Transient plane heat source method.
 
 Confirm the current revision, scope, specimen suitability, and licensing with the issuing organization. Verify supplier values against the original TDS and its stated method.
+
+*Maintained by Ouyang Xiaohui (Owen Ouyang), Ouyang Thermal. Last reviewed 2026-12-14. The worked example is an illustrative bulk-resistance calculation with stated assumptions, not measured product data.*
 

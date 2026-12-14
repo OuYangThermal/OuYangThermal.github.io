@@ -135,3 +135,10 @@
 - Eleventh consecutive weekly GSC read blocked by the expired session (2026-09-29, 10-08, 10-12, 10-19, 10-27, 11-02, 11-09, 11-16, 11-23, 11-30, 12-07).
 - Standing baseline (last validated full read 2026-09-28): 5 clicks / 24 impressions / avg CTR 20.8% / avg position 8.8. Supplementary user-observed read 2026-11-09: 6 clicks / 27 impressions / avg CTR 22.2% / avg position 8.4; sitemap re-submitted 2026-11-09.
 - OWNER ACTION (standing since 2026-09-29): user signs in to Google once in the managed browser (same window/profile the delegated tasks use); next run retries the full Performance + Links read.
+
+## 2026-12-14 — GSC read BLOCKED (login session still expired; direct observation)
+
+- Live-browser check 15:02–15:04 CST: search.google.com/search-console?resource_id=https://ouyangthermal.github.io/ redirected to the public /about page ("Improve your performance on Google Search", "Start now"); property did not open signed in. No sign-in attempted per policy; no settings changed. No Performance, Links, sitemap, index data could be recorded; whether an AI-search performance report exists in GSC could NOT be checked (not "none exists"). Do NOT report "no new queries/backlinks" as a finding.
+- Twelfth consecutive weekly GSC read blocked by the expired session (since 2026-09-29).
+- Standing baseline (last validated full read 2026-09-28): 5 clicks / 24 impressions / avg CTR 20.8% / avg position 8.8. Supplementary user-observed read 2026-11-09: 6 clicks / 27 impressions / avg CTR 22.2% / avg position 8.4; sitemap re-submitted 2026-11-09.
+- OWNER ACTION (standing since 2026-09-29): user signs in to Google once in the managed browser (same window/profile the delegated tasks use); next run retries the full Performance + Links read.

@@ -718,3 +718,11 @@ Subject: Re: R = t/(k·A) worked examples for your "more than just a high W/mK v
 > https://ouyangthermal.github.io
 
 **Status:** PREPARED 2026-12-07. Final follow-up (max 2); resource-link only, no sample offer; explicit-To `+send` only.
+
+## 2026-12-14 — Batch 8 follow-up #2 (final) SENDS COMPLETED (window last day)
+
+- **Pre-send check (2026-12-14 ~15:05 CST):** Gmail +triage returned no messages from troy-technical.jp, igorslab.de, techsil.co.uk, raypcb.com or pcbway.com and no mailer-daemon bounces after 2026-12-06 (caveat: CLI triage search is unreliable for very new mail — recorded as "no match returned", not proof of no reply).
+- **Troy-Technical (#15) follow-up #2 (final) SENT 2026-12-14** (message 1a2735c43405ded6; explicit-To `+send`; final sent message confirms To: info@troy-technical.jp). Text as prepared 2026-12-07. Max-2 follow-up rule reached — thread CLOSED unless they reply.
+- **igor'sLAB (#16) follow-up #2 (final) SENT 2026-12-14** (message 1a2735c522fa5cca; explicit-To `+send`; To verified igor@igorslab.de). Resource-link only, no sample offer. Thread CLOSED unless he replies.
+- **HELD unchanged:** TECHSiL/RayPCB follow-up #1 re-send (user nod pending), PCBWay follow-up #1 (user decision pending), Batch 5 editorial Bodo's B1 / PCBWay P1 PREPARED ONLY for Monday approval list.
+- **New-target check:** Parker Chomerics twelfth pass opened no pitchable target (Mouser/JHC are competitor distributor channels; no verifiable editorial inbox). Next batch needs a fresh target source — candidates to verify next cycle: independent engineer blogs / resource pages in the Troy-Technical mold (verify contact on their own page before drafting; never guess).

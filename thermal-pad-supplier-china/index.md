@@ -3,6 +3,8 @@ title: Thermal Pad Supplier Evaluation in China
 description: Engineering criteria for evaluating thermal pad candidates and supply coordination in China.
 permalink: /thermal-pad-supplier-china/
 alternate_zh: /zh/thermal-pad/
+author: Ouyang Xiaohui
+updated: 2026-12-14
 commercial_contact: true
 contact_message: "Hi Ouyang, I'm evaluating a thermal pad for my application. Could you help me select the right material? Source: Thermal Pad Supplier China"
 email_subject: "Thermal Pad Inquiry – China Supplier"
@@ -81,6 +83,22 @@ One published internal benchmark shows how a matched-condition comparison is pre
 - Full traceability (thickness series, electrical data, raw evidence, and limits) is on the case page: [Case 001: FT-BN035 vs SP2000 reference sample]({{ '/benchmark-evidence/ft-bn035-vs-sp2000-reference-sample/' | relative_url }}).
 
 This is internal comparative testing under the stated conditions — not a third-party certification, not universal superiority, and not a drop-in replacement claim. Your material must still be benchmarked under your conditions.
+
+## Custom die-cut thermal pads: what to freeze before sampling
+
+Most production pads are not rectangles cut from a sheet at the bench — they are die-cut parts with holes, slots, pull tabs, and liners that must register to the assembly. A custom die-cut evaluation should freeze the following before samples are cut, because each item changes either the thermal result or the placement process:
+
+| Drawing / process input | Why it must be frozen |
+| --- | --- |
+| Outline, holes, slots, and keep-outs with tolerances | Registration error moves the pad off the heat source; tolerance stack decides worst-case coverage |
+| Nominal thickness and thickness tolerance | Sets the compression window across the real gap range (see the [thickness selection guide]({{ '/thermal-pad/thermal-pad-thickness-selection-guide/' | relative_url }})) |
+| Hardness / compression-deflection behavior | Decides clamping force at minimum and maximum gap, and whether tall components are overloaded |
+| Liner type, tab position, and peel direction | Placement speed and edge damage on the line; small die-cuts need handling design, not just a shape |
+| Edge quality and debris limits | Die-cut edge debris can contaminate optical or high-voltage assemblies; agree the inspection criterion before pilot |
+| Sheet vs. kiss-cut-on-liner vs. roll format | Changes placement automation, storage, and lot traceability |
+| Drawing revision and change notification | Formulation, carrier, liner, tool, and site changes must trigger re-qualification, not silent substitution |
+
+Send the drawing (or a dimensioned sketch), gap range, compression condition, and annual volume estimate with a sample request — that is enough to structure a die-cut sample and a same-condition benchmark against the incumbent part. No cutting tolerance or capability figure is claimed here: capability must be confirmed against your drawing and verified on delivered lots (multi-lot review, Gate 10 below).
 
 ## Request a Thermal Pad Sample
 
@@ -199,6 +217,8 @@ Against the module maker's thermal and isolation requirements: Rth at the define
   ]
 }
 </script>
+
+*Maintained by Ouyang Xiaohui (Owen Ouyang), Ouyang Thermal. Last reviewed 2026-12-14. Case 001/002 values are internal comparative-test results under the stated conditions; no die-cut capability figure is claimed without drawing-specific confirmation.*
 
 ## Related engineering guides
 

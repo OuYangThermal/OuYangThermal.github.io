@@ -270,3 +270,23 @@ Retest executed on perplexity.ai (no login): all three answers fully generated, 
 1. AI citation is volatile at our scale: cited once (11-30), absent the next snapshot (12-07), while organic #1 held three snapshots running. Organic position is the steadier signal; citation needs repeated appearance before it is recorded as stable.
 2. Q4's Overview source set shrank to 7 and leaned consumer/DIY (Tom's Hardware, YouTube, Arctic Silver) — the Overview's framing oscillates between qualification-testing (11-30, when we were cited) and grease-substitute shopping (12-07). Our page matches the first framing; nothing to change on the page from this snapshot alone (rank protection: organic #1).
 3. Q1 remains ownerless (five different top-5 sets); Q2/Q3 citation sets stable. Indexation remains the first gate (GSC blocked, eleventh week).
+
+## Retest 2026-12-14 — Google AI Overviews (4 questions, no login) — Dow citation returned in source list
+
+- Live-browser run 2026-12-14 15:02–15:04 CST, plain google.com English queries (hl=en, gl=us, signed-out; footer location 80920, Colorado Springs, CO). AI Overview rendered for all four; each fully expanded and source list opened before recording. One Google "unusual traffic" check on Q1 cleared via reCAPTCHA; no sign-in, no settings changed. Single snapshot, not a ranking.
+- **Q4 citation RETURNED (source-list level):** the Overview's source cards / "10 sites" list include "Dow 5121C Alternative Evaluation and Benchmark Process" (labeled GitHub, dated May 28, 2026) — our Dow page; the Overview body/inline links do not name Ouyang Thermal this time (inline: Farnell, Ellsworth, NEDC, Krayden, Dow). Citation tally for Q4: cited 2026-11-30 (inline + first source), absent 2026-12-07, cited 2026-12-14 (source list) — 2 of last 3 snapshots; still not "stable" until it repeats consecutively, but no longer a one-off.
+- **Dow page organic #1 for the fourth consecutive snapshot** (2026-11-23, 11-30, 12-07, 12-14).
+- Q1/Q2/Q3: Ouyang Thermal still NOT mentioned or cited, not in organic top 10 visible. Q1 top 5 turned over again (Weetect, East Carbon, Marian blog, Matrix Technology, Stockwell — sixth different set in six snapshots). Q2: Kitagawa/JARO/T-Global hold top 3, NEDC #4, Wakefield #5 (Sheen out of top 5). Q3 stable character (Tocco, Polymer Science, Saint-Gobain, LinkedIn, JBC).
+
+| Date | Engine | Question | Ouyang cited in AI Overview? | AI Overview brands/sources | Top 5 organic |
+|---|---|---|---|---|---|
+| 2026-12-14 | Google AI Overviews | Best thermal gap pad manufacturer | No | Henkel/Bergquist, Laird, Parker Chomerics, Fujipoly, 3M, Saint-Gobain; Matrix Technology, Fortune Business Insights, Joiny, Ellsworth, Parker, Marian, Stockwell (11 sources) | Weetect; East Carbon; Marian blog; Matrix Technology; Stockwell |
+| 2026-12-14 | Google AI Overviews | Silicone free thermal pad supplier | No | Kitagawa, Jaro, NEDC, Wakefield, Stanford Advanced Materials, Gallop Innotek, Amec Thermasol; Kitagawa, JARO, Sheen, NEDC, Wakefield (11 sources) | Kitagawa; JARO; T-Global; NEDC; Wakefield |
+| 2026-12-14 | Google AI Overviews | Thermal interface material supplier for EV battery | No | Boyd, Saint-Gobain, Polymer Science, Sika, H.B. Fuller, Elkem, Dow, Henkel, JBC; Tocco, Polymer Science, Saint-Gobain, Elkem, Sika (10 sources) | Tocco; Polymer Science; Saint-Gobain; LinkedIn; JBC |
+| 2026-12-14 | Google AI Overviews | Alternative to Dow 5121C thermal pad | **YES — source list** (not inline) | DOWSIL TC-5121C LV, TC-4025, TC-4525, Bergquist Gap Pad VO / Hi-Flow 650P; Farnell, NEDC, Gallop, Octopart, Ellsworth, Krayden, Dow + **our Dow page (GitHub-labeled card)** (10 sources) | **ouyangthermal.github.io (#1, fourth consecutive)**; Ellsworth UK; Biesterfeld; NEDC; Tom's Hardware forums |
+
+### Reads (hypotheses, not facts)
+
+1. Q4 citation is intermittent but recurring (2 of 3 snapshots) and tracks the organic #1 position; the cited asset is the methodology page, not a product claim. Rank protection stands: no URL/title overhaul on the Dow page.
+2. Q1 remains ownerless (six different top-5 sets); this week's pad money-page die-cut expansion targets the Tier B "custom die cut thermal pads China" intent (keyword-map 79, Expand existing) rather than the unstable "best manufacturer" head term.
+3. Indexation remains the first gate (GSC blocked, twelfth week).
