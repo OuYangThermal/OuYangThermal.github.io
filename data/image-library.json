@@ -2320,6 +2320,42 @@
    "contains_customer_information": false,
    "status": "published",
    "notes": "Frame from the AI-generated 10-second engineering short on vertical-mount gel slump: Parker Chomerics THERM-A-GAP GEL 75VT (7.5 W/m·K, Vertical Tackiness for ADAS vertical mounts) frames the question; footage shows a representative gap pad as illustration, not the gel. Do not present as a real product photograph."
+  },
+  {
+   "id": "VID-16",
+   "filename": "engineering-short-pcm-pumpout-cycles.jpg",
+   "path": "/assets/videos/engineering-short-pcm-pumpout-cycles.jpg",
+   "format": "jpg",
+   "width": 1280,
+   "height": 720,
+   "aspect_ratio": "16:9",
+   "file_size_bytes": 33196,
+   "sha256": "4e2936a48c7ec4691b703ec6473ed46a6cad3e0fa17b4d33b4b58409b479bb4b",
+   "content_type": "application-diagram",
+   "authenticity": "generated-engineering-diagram",
+   "source": "project-created",
+   "rights_status": "approved-for-owned-site",
+   "products": [
+    "thermal-pad"
+   ],
+   "applications": [
+    "power-electronics"
+   ],
+   "topics": [
+    "video-poster",
+    "concept-visual"
+   ],
+   "primary_page": "/thermal-interface-materials-video/",
+   "used_on": [
+    "/thermal-interface-materials-video/"
+   ],
+   "alt": "Thin light gray-blue thermal pad sheet on a metal plate in a laboratory press",
+   "caption": "Concept visual. AI-generated video frame used as the video poster; not a real product photograph or performance claim.",
+   "reuse_policy": "primary-page-only",
+   "contains_brand": false,
+   "contains_customer_information": false,
+   "status": "published",
+   "notes": "Frame from the AI-generated 10-second engineering short on phase-change pump-out cycling data: Solstice PTM6880 vs PTM7950 figures (+30-42% vs +85-119% thermal resistance after 750 thickness cycles, TIMA 5 / ASTM D5470) are manufacturer data published by distributor Krayden, not independent measurement; footage shows a representative pad sheet as illustration, not the phase-change material. Do not present as a real product photograph."
   }
  ]
 }
