@@ -2356,6 +2356,42 @@
    "contains_customer_information": false,
    "status": "published",
    "notes": "Frame from the AI-generated 10-second engineering short on phase-change pump-out cycling data: Solstice PTM6880 vs PTM7950 figures (+30-42% vs +85-119% thermal resistance after 750 thickness cycles, TIMA 5 / ASTM D5470) are manufacturer data published by distributor Krayden, not independent measurement; footage shows a representative pad sheet as illustration, not the phase-change material. Do not present as a real product photograph."
+  },
+  {
+   "id": "VID-17",
+   "filename": "engineering-short-busbar-pad-footprint.jpg",
+   "path": "/assets/videos/engineering-short-busbar-pad-footprint.jpg",
+   "format": "jpg",
+   "width": 1280,
+   "height": 720,
+   "aspect_ratio": "16:9",
+   "file_size_bytes": 36810,
+   "sha256": "5dcccf225d61fbcb236be6c4d7cbb19026dc0b6febe2adbba4290298abd0195e",
+   "content_type": "application-diagram",
+   "authenticity": "generated-engineering-diagram",
+   "source": "project-created",
+   "rights_status": "approved-for-owned-site",
+   "products": [
+    "thermal-pad"
+   ],
+   "applications": [
+    "power-electronics"
+   ],
+   "topics": [
+    "video-poster",
+    "concept-visual"
+   ],
+   "primary_page": "/thermal-interface-materials-video/",
+   "used_on": [
+    "/thermal-interface-materials-video/"
+   ],
+   "alt": "Thin light gray-blue thermal pad sheet on a metal plate in a laboratory press",
+   "caption": "Concept visual. AI-generated video frame used as the video poster; not a real product photograph or performance claim.",
+   "reuse_policy": "primary-page-only",
+   "contains_brand": false,
+   "contains_customer_information": false,
+   "status": "published",
+   "notes": "Frame from the AI-generated 10-second engineering short on busbar pad specification: terminal-island vs bar-face heat flux and die-cut-to-footprint, based on a busbar vendor's published case (unnamed European PCS integrator; terminal 96 to 81 °C after replacing a folded oversize pad with a 0.5 mm, 3.0 W/m·K pad die-cut to footprint) — vendor case numbers, not our measurement; footage shows a representative pad sheet as illustration, not a busbar. Do not present as a real product photograph."
   }
  ]
 }
