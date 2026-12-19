@@ -2392,6 +2392,42 @@
    "contains_customer_information": false,
    "status": "published",
    "notes": "Frame from the AI-generated 10-second engineering short on busbar pad specification: terminal-island vs bar-face heat flux and die-cut-to-footprint, based on a busbar vendor's published case (unnamed European PCS integrator; terminal 96 to 81 °C after replacing a folded oversize pad with a 0.5 mm, 3.0 W/m·K pad die-cut to footprint) — vendor case numbers, not our measurement; footage shows a representative pad sheet as illustration, not a busbar. Do not present as a real product photograph."
+  },
+  {
+   "id": "VID-18",
+   "filename": "engineering-short-cold-plate-flatness.jpg",
+   "path": "/assets/videos/engineering-short-cold-plate-flatness.jpg",
+   "format": "jpg",
+   "width": 1280,
+   "height": 720,
+   "aspect_ratio": "16:9",
+   "file_size_bytes": 37617,
+   "sha256": "33058fe25467b94352c51f418bb5f0e9bc7ee74eec5792f043489ed355c79d64",
+   "content_type": "application-diagram",
+   "authenticity": "generated-engineering-diagram",
+   "source": "project-created",
+   "rights_status": "approved-for-owned-site",
+   "products": [
+    "thermal-pad"
+   ],
+   "applications": [
+    "power-electronics"
+   ],
+   "topics": [
+    "video-poster",
+    "concept-visual"
+   ],
+   "primary_page": "/thermal-interface-materials-video/",
+   "used_on": [
+    "/thermal-interface-materials-video/"
+   ],
+   "alt": "Light gray-blue thermal pad sheet on a brushed metal cold plate under a descending metal plate",
+   "caption": "Concept visual. AI-generated video frame used as the video poster; not a real product photograph or performance claim.",
+   "reuse_policy": "primary-page-only",
+   "contains_brand": false,
+   "contains_customer_information": false,
+   "status": "published",
+   "notes": "Frame from the AI-generated 10-second engineering short on cold-plate flatness: a cold-plate vendor's guide (2026-12-09) puts the target grease bond line at about 20–50 µm and notes 50 µm out of flat makes grease two to three times thicker in places; typical flatness about 0.02–0.05 mm over a large IGBT footprint — vendor guide typicals, not our measurement. Do not present as a real product photograph."
   }
  ]
 }
