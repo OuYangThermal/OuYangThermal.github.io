@@ -99,3 +99,7 @@
 ## 2026-12-14 (observation, not yet a stable win)
 
 - Dow 5121C page: organic #1 for "Alternative to Dow 5121C thermal pad" in four consecutive weekly snapshots (2026-11-23, 11-30, 12-07, 12-14); AI Overview citation in 2 of the last 3 snapshots (2026-11-30 inline + first source; 2026-12-14 source list). Recorded as a strengthening observation — "stable citation" still requires consecutive repetition.
+
+## 2026-12-21 (observation strengthening, still not a stable-citation claim)
+
+- Dow 5121C page: AI Overview citation in 3 of the last 4 weekly snapshots and now two consecutive (2026-12-14 source list; 2026-12-21 inline "GitHub" label + source list), while organic position slipped #1 → #2 this snapshot after four consecutive #1s. Recorded as a strengthening observation — brand name still does not appear in the Overview body (page displayed as "GitHub"), and one #2 snapshot is not a ranking trend.

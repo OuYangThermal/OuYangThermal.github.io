@@ -290,3 +290,23 @@ Retest executed on perplexity.ai (no login): all three answers fully generated, 
 1. Q4 citation is intermittent but recurring (2 of 3 snapshots) and tracks the organic #1 position; the cited asset is the methodology page, not a product claim. Rank protection stands: no URL/title overhaul on the Dow page.
 2. Q1 remains ownerless (six different top-5 sets); this week's pad money-page die-cut expansion targets the Tier B "custom die cut thermal pads China" intent (keyword-map 79, Expand existing) rather than the unstable "best manufacturer" head term.
 3. Indexation remains the first gate (GSC blocked, twelfth week).
+
+## Retest 2026-12-21 — Google AI Overviews (4 questions, no login) — Dow citation consecutive; organic #1 → #2
+
+- Live-browser run 2026-12-21 14:55–15:01 CST, plain google.com English queries (hl=en, gl=us, signed-out; footer location Colorado Springs, CO). AI Overview rendered for all four; each fully expanded and source list opened before recording. One Google "unusual traffic" check on Q1 cleared via reCAPTCHA; no sign-in, no settings changed. Single snapshot, not a ranking.
+- **Q4 citation CONSECUTIVE (inline-label level):** the Overview's closing note ("datasheet values alone do not guarantee drop-in equivalence — test candidates under your exact clamping pressure, bond-line thickness, and thermal cycling conditions") carries an inline source label "GitHub", and the 17-source list includes "Dow 5121C Alternative Evaluation and Benchmark Process" (GitHub-labeled, dated May 28, 2026) — our Dow page. The brand name "Ouyang Thermal" itself does not appear in the Overview body. Citation tally for Q4: cited 2026-11-30 (inline + first source), absent 2026-12-07, cited 2026-12-14 (source list), cited 2026-12-21 (inline label + source list) — 3 of last 4 snapshots, now two consecutive.
+- **Dow page organic #2 this snapshot** (gallop innotek #1), after four consecutive #1 snapshots (2026-11-23, 11-30, 12-07, 12-14). One snapshot at #2 is not a trend; rank protection stands (no URL/title overhaul), watch next snapshot.
+- Q1/Q2/Q3: Ouyang Thermal still NOT mentioned or cited. Q1 top 5 turned over again (Weetect, Marian, Matrix Technology, Jiuju, Krayden — seventh different set in seven snapshots). Q2: Kitagawa/JARO/T-Global hold top 3, Sheen #4, NEDC #5. Q3: Sika now organic #1 (was Tocco), then Tocco, Polymer Science, Saint-Gobain, JBC.
+
+| Date | Engine | Question | Ouyang cited in AI Overview? | AI Overview brands/sources | Top 5 organic |
+|---|---|---|---|---|---|
+| 2026-12-21 | Google AI Overviews | Best thermal gap pad manufacturer | No | Henkel/Bergquist, Laird/DuPont, Parker Chomerics, Fujipoly, Gelid, Thermal Grizzly, T-Global, Honeywell; NEDC, Parker, Matrix, Jiuju, Krayden, Marian (10 sources) | Weetect; Marian; Matrix Technology; Jiuju; Krayden |
+| 2026-12-21 | Google AI Overviews | Silicone free thermal pad supplier | No | Kitagawa, JARO, T-Global, NEDC, Wakefield, Sheen, Stanford Advanced Materials, Amec Thermasol; Wakefield, JARO, Kitagawa, NEDC, T-Global, Sheen (11 sources) | Kitagawa; JARO; T-Global; Sheen; NEDC |
+| 2026-12-21 | Google AI Overviews | Thermal interface material supplier for EV battery | No | Sika, Boyd, Polymer Science, Saint-Gobain, Elkem, LG Chem, H.B. Fuller, 3M, Dow, Henkel, Shin-Etsu, JBC; Sika, JBC, Polymer Science, ACS Material, Saint-Gobain (11 sources) | Sika; Tocco Earth; Polymer Science; Saint-Gobain; JBC |
+| 2026-12-21 | Google AI Overviews | Alternative to Dow 5121C thermal pad | **YES — inline label + source list** (brand name not in body) | Dow/DOWSIL, Laird, Shin-Etsu, Bergquist, Parker Chomerics, T-Global, Honeywell; ConRo, Gluespec, Krayden, Gallop, Laird, Dow, Mouser, NEDC + **our Dow page (GitHub-labeled)** (17 sources) | Gallop Innotek; **ouyangthermal.github.io (#2)**; Reddit; Amazon; Tom's Hardware |
+
+### Reads (hypotheses, not facts)
+
+1. Q4 citation is now recurring and consecutive (3 of 4, last two in a row) even as organic slipped #1 → #2 in the same snapshot — citation and organic position do not move in lockstep at this scale. The cited sentence is again the qualification-methodology framing, not a product claim.
+2. The Overview displays our page as "GitHub", not "Ouyang Thermal" — citation value accrues to the page, brand-name visibility does not. Nothing to change on the page from this alone; do not chase the label.
+3. Q3 (EV battery) remains distributor/manufacturer-hub territory; this week's /battery-pack/ hub upgrade + cooling-plate worked example target the supplier-intent side of that query honestly (no product figures claimed). Indexation remains the first gate (GSC blocked, thirteenth week).
