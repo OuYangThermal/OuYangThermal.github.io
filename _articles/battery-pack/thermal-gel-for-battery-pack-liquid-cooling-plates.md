@@ -16,7 +16,7 @@ email_subject: "Battery PACK Thermal Material Inquiry"
 commercial_url: /thermal-gel-supplier-china/
 commercial_label: "thermal gel supplier evaluation in China"
 date: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-21
 ---
 
 <div class="quick"><strong>Quick answer</strong><p>Large-area dispensing needs strict volume and path control.</p></div>
@@ -56,11 +56,25 @@ Thermal conductivity describes heat transport through material. The installed in
 
 Also record temperature range, surface finish, vibration or power cycling, material compatibility, inspection, rework, storage, lot control, and any applicable regulatory requirement. A supplier typical value is not a universal guarantee.
 
+## Worked example: gap range, dispense volume, and ΔT
+
+Illustrative screening arithmetic — stated assumptions, not measured product data. Module footprint 200 × 150 mm (0.030 m²), heat load 100 W, gel conductivity class 3 W/m·K, installed gap 1.0–2.0 mm with 1.5 mm nominal. Bulk resistance R = t/(k·A):
+
+| Installed BLT | Bulk R | ΔT at 100 W |
+| --- | --- | --- |
+| 1.0 mm (min gap) | ≈0.011 K/W | ≈1.1 K |
+| 1.5 mm (nominal) | ≈0.017 K/W | ≈1.7 K |
+| 2.0 mm (max gap) | ≈0.022 K/W | ≈2.2 K |
+
+The same geometry sets the dispense volume: full coverage at 1.5 mm needs 0.030 m² × 1.5 mm = 45 cm³ per module before squeeze-out allowance, so a ±0.5 mm gap swing is a ±15 cm³ volume swing the bead path and shot size must absorb without starving the max-gap corner or flooding keep-out zones at the min-gap corner. That is why volume and path control — not the conductivity headline — is usually the first qualification risk on large cooling plates.
+
+Model assumptions and limits: one-dimensional steady-state bulk conduction through a uniform, fully wetted layer. Contact resistance at both faces, voiding, spreading in the plate, and coolant-side resistance are additional terms this arithmetic does not include; a partially voided interface can perform far worse than the table. Use it to size the gap/volume problem and set validation corners, then measure on instrumented hardware. Check your own geometry with the [Thermal Resistance Calculator]({{ '/engineering-resources/thermal-resistance-calculator/' | relative_url }}), compare candidate datasheets on aligned conditions with the [TIM TDS Comparison Tool]({{ '/engineering-resources/tim-tds-comparison-tool/' | relative_url }}), and turn the controls into a checklist with the [Second Source Qualification Generator]({{ '/engineering-resources/second-source-qualification-generator/' | relative_url }}).
+
 ## Application example
 
-Develop bead paths in a transparent or instrumented fixture, then validate full-area coverage and thermal mapping.
+Develop bead paths in a transparent or instrumented fixture, then validate full-area coverage and thermal mapping at the min, nominal, and max gap corners from the worked example above.
 
-This is an engineering illustration, not a claimed customer case. Final limits depend on the design, material formulation, and stated test conditions.
+This is an engineering illustration, not a claimed customer case. Final limits depend on the design, material formulation, and stated test conditions. For the supplier-evaluation view of the same interface, see [Battery Pack Thermal Materials]({{ '/battery-pack/' | relative_url }}).
 
 ## Common mistakes
 
@@ -77,6 +91,8 @@ Ranking only by W/m·K; mixing data from different methods; ignoring tolerance a
 
 - [ASTM D5470-17(2024)](https://store.astm.org/standards/d5470), Standard Test Method for Thermal Transmission Properties of Thermally Conductive Electrical Insulation Materials. ASTM states that its idealized heat flow does not directly reproduce most applications.
 - [ISO 22007-2:2022](https://www.iso.org/standard/81836.html), Plastics — Determination of thermal conductivity and thermal diffusivity — Part 2: Transient plane heat source method.
+
+*By Ouyang Xiaohui, Ouyang Thermal. Last reviewed 2026-12-21.*
 
 Confirm the current revision, scope, specimen suitability, and licensing with the issuing organization. Verify supplier values against the original TDS and its stated method.
 
